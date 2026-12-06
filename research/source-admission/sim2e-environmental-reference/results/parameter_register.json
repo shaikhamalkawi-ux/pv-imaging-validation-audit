@@ -1,0 +1,46 @@
+{
+  "cec": {
+    "Canadian_Solar_Inc__CS5P_220M": {
+      "alpha_sc": 0.004539,
+      "a_ref": 2.635926,
+      "I_L_ref": 5.11426,
+      "I_o_ref": 8.102508e-10,
+      "R_sh_ref": 381.254425,
+      "R_s": 1.066023,
+      "Adjust": 8.619516
+    },
+    "Canadian_Solar_Inc__CS6P_220M": {
+      "alpha_sc": 0.003993,
+      "a_ref": 1.515583,
+      "I_L_ref": 7.980784,
+      "I_o_ref": 2.095842e-10,
+      "R_sh_ref": 293.871094,
+      "R_s": 0.397651,
+      "Adjust": -3.311191
+    }
+  },
+  "setpoints_A": {
+    "Canadian_Solar_Inc__CS5P_220M": {
+      "V10": 0.20434185632557603,
+      "V25": 0.51085464081394,
+      "V50": 1.02170928162788,
+      "V70": 1.430392994279032
+    },
+    "Canadian_Solar_Inc__CS6P_220M": {
+      "V10": 0.3190586665700202,
+      "V25": 0.7976466664250504,
+      "V50": 1.5952933328501009,
+      "V70": 2.233410665990141
+    }
+  },
+  "arch_sha256": "1f5048484b2839579d1097504a9cef671ce16dc0eb8ed9778dc125abcfd2d0a4",
+  "wheel_sha256": "d40aed5188b75e2ac21299af506a91ea1fac013d837caa73e20e27dd49239c5a",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "pvlib": "0.15.0"
+  },
+  "comparison_guard_log": 1e-07
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS_CONDITIONAL_FINITE_CEC_TRANSPORT_ONLY",
+  "cases": 850,
+  "perturbed_cases": 800,
+  "model_records": 2,
+  "conditions_per_model": 25,
+  "coarse_conditions": 9,
+  "STC_replay_cases": 34,
+  "nonempty_subsets": 127,
+  "subset_evaluations": 2032,
+  "eligible_pair_comparisons_across_pools": 343360,
+  "box_oracle_checks": 46010240,
+  "max_endpoint_relative_difference": 9.626412453611617e-09,
+  "max_fixed_voltage_relative_difference": 5.6141706610386644e-14,
+  "max_current_equation_residual_A": 3.630484801675493e-12,
+  "label_changes_from_STC": 0,
+  "naive_STC_reference_disagreements": 551,
+  "naive_reference_healthy_mislabel": 48,
+  "scope": "two CEC parameter records and frozen synthetic perturbation factors; finite grid, no actual sensor bounds or optical/empirical validation"
+}

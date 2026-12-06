@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "primary_files": 9,
+  "byte_identical": 9,
+  "sha256": {
+    "QA.json": "eb7f35bf6aceec0e56b4da731909c4e489873bef42b175dffaf99aaaecd52d61",
+    "all_subsets.csv": "ee4e69d2a340462f146649e4ff05043f8d8a4b1ff68bc638a00f2d190dfa46f9",
+    "cases.csv": "1058db8cc558c84592febb50d6f6fe3bfee6ff5d6d54a0cf11a7d4b24d13a9e9",
+    "family_best.csv": "f0863a8445ba73505a7522fc93ae67631675e019826eb5774f9a9eb21bdccbeb",
+    "full_family.csv": "ac48ef7d46183346838157d8bef6d0fe4b4e8b12ee18c4bf908a4bfcbfe095b8",
+    "label_transport.csv": "e32ed1ea05694d62cda7773767f35903512abfd760e15c583ec51dbb895ffe94",
+    "minimum_sets.csv": "2b1b059e3bb9454f9b48a4df125a8ffe15ad5e420120828eaaa0209cbcff6b57",
+    "parameter_register.json": "2393ccc33bfb6da032d56578442f81c46827e517be49d5ae8ae09ae5e5c0e348",
+    "solver_QA.csv": "f1efaf5e38c49cd67f475f543935d43312e4ec7ec6e926764b8d5f05215416a9"
+  },
+  "scope": "fresh output directory, same pinned software and source archive"
+}

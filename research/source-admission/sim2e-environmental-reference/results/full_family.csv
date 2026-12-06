@@ -1,0 +1,17 @@
+model,grid,task,condition,pairs,critical_radius,amb_0,amb_0.001,amb_0.01,amb_0.05,amb_0.1,amb_0.2,amb_0.5,amb_1
+Canadian_Solar_Inc__CS5P_220M,fine,state,known,3400,0.08521048528177233,0,0,0,0,8,20,132,311
+Canadian_Solar_Inc__CS5P_220M,fine,state,unknown,85000,0.08521048528177233,0,0,0,0,9,31,302,583
+Canadian_Solar_Inc__CS5P_220M,fine,label,known,2400,0.20011078612103717,0,0,0,0,0,0,99,240
+Canadian_Solar_Inc__CS5P_220M,fine,label,unknown,60000,0.098173883516500915,0,0,0,0,1,11,214,417
+Canadian_Solar_Inc__CS5P_220M,coarse,state,known,1224,0.086828949820202866,0,0,0,0,2,6,46,112
+Canadian_Solar_Inc__CS5P_220M,coarse,state,unknown,11016,0.086828949820202866,0,0,0,0,2,6,51,148
+Canadian_Solar_Inc__CS5P_220M,coarse,label,known,864,0.20011078612103717,0,0,0,0,0,0,35,87
+Canadian_Solar_Inc__CS5P_220M,coarse,label,unknown,7776,0.20011078612103717,0,0,0,0,0,0,40,111
+Canadian_Solar_Inc__CS6P_220M,fine,state,known,3400,0.087929670077814492,0,0,0,0,9,20,130,308
+Canadian_Solar_Inc__CS6P_220M,fine,state,unknown,85000,0.087929670077814492,0,0,0,0,9,25,291,621
+Canadian_Solar_Inc__CS6P_220M,fine,label,known,2400,0.19959061825748847,0,0,0,0,0,1,97,241
+Canadian_Solar_Inc__CS6P_220M,fine,label,unknown,60000,0.19296568580369744,0,0,0,0,0,6,196,449
+Canadian_Solar_Inc__CS6P_220M,coarse,state,known,1224,0.089355304989000267,0,0,0,0,3,7,43,112
+Canadian_Solar_Inc__CS6P_220M,coarse,state,unknown,11016,0.089355304989000267,0,0,0,0,3,7,47,149
+Canadian_Solar_Inc__CS6P_220M,coarse,label,known,864,0.19959061825748847,0,0,0,0,0,1,32,87
+Canadian_Solar_Inc__CS6P_220M,coarse,label,unknown,7776,0.19959061825748847,0,0,0,0,0,1,36,112
