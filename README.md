@@ -13,6 +13,7 @@
 - [Swiss reference-record sensitivity](research/source-admission/swiss-reference/) — exact rational replay; physical identity reconciliation and longitudinal EL validation remain on hold.
 - [Mateo database structural source inventory](research/source-admission/mateo-database/) — read-only physical-index checks; no matched measurement cohort admitted.
 - [Sandia historical raw-feature recovery](research/source-admission/sandia-raw-recovery/) — bounded TIFF descriptor replay, 36 new matches; full raw replay and independent validation remain open.
+- [SIM1B conditional physics simulation](research/source-admission/sim1b-physics/) — verified pvlib and 144-half-cell circuit simulations, explicit optical and empirical limits.
 
 The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
 
