@@ -1,5 +1,17 @@
 # PV Imaging Validation Audit — Project 99pv
 
+## Current paper companion — 32b PV
+
+**When does electroluminescence add electrical information? Separating power magnitude and observation assignment in photovoltaic modules**
+
+- [Public research companion: code, worked example and verification](research/r244/)
+- [Live paired-loss / assignment calculator](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/)
+- [Live conditional inspection-list planner](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/inspection/)
+
+The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
+
+---
+
 **Scientific identity:** dataset ancestry, physical sample units, model selection and result-specific evidence support for AI-assisted photovoltaic imaging research.
 
 **Status:** **R57 WORKING RESEARCH — reproducible source-only and non-imaging additions; NOT submission-final, NOT a completed systematic review, NOT a certified leakage detector.** R55 frozen predecessor retained unchanged.
