@@ -5,6 +5,7 @@
 **When does electroluminescence add electrical information? Separating power magnitude and observation assignment in photovoltaic modules**
 
 - [Public research companion: code, worked example and verification](research/r244/)
+- [Current HTML research suite and offline source](research/web-suite/) — unified interface, charts, examples, local report export, verified calculation cores.
 - [Live paired-loss / assignment calculator](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/)
 - [Live conditional inspection-list planner](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/inspection/)
 - [Live electrical readout certificate — R253 independent extension](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/certificate/) · [Source and tests](research/r253/)
