@@ -12,6 +12,7 @@
 - [External source-admission audit: OptimalPV](research/source-admission/optimalpv/) — executable Python checks; R256 validation remains on hold.
 - [Swiss reference-record sensitivity](research/source-admission/swiss-reference/) — exact rational replay; physical identity reconciliation and longitudinal EL validation remain on hold.
 - [Mateo database structural source inventory](research/source-admission/mateo-database/) — read-only physical-index checks; no matched measurement cohort admitted.
+- [Sandia historical raw-feature recovery](research/source-admission/sandia-raw-recovery/) — bounded TIFF descriptor replay, 36 new matches; full raw replay and independent validation remain open.
 
 The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
 
