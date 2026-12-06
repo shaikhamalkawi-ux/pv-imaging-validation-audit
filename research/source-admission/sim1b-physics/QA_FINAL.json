@@ -1,0 +1,131 @@
+{
+  "status": "PASS_CONDITIONAL_SIMULATION_ONLY",
+  "sim1b_archives": 3,
+  "manifest_entries": 32,
+  "high_precision_endpoint_checks": 306,
+  "max_relative_endpoint_discrepancy": 9.133068565489062e-15,
+  "log_contribution_checks": 204,
+  "max_log_contribution_discrepancy": 5.446897235269978e-13,
+  "iv_points": 25551,
+  "max_current_equation_residual_A": 4.796163466380676e-14,
+  "matched_pairs": 72,
+  "different_label_pairs": 60,
+  "by_baseline": {
+    "Canadian_Solar_Inc__CS5P_220M": [
+      20,
+      24
+    ],
+    "Canadian_Solar_Inc__CS6P_220M": [
+      20,
+      24
+    ],
+    "synthetic_SDM": [
+      20,
+      24
+    ]
+  },
+  "pvlib_same_equation_replay": {
+    "cases.csv": {
+      "rows": 51,
+      "max_absolute_numeric_difference": 2.5903830952520793e-11,
+      "non_numeric_exact": true
+    },
+    "matched_power_pairs.csv": {
+      "rows": 72,
+      "max_absolute_numeric_difference": 0.0,
+      "non_numeric_exact": true
+    },
+    "iv_curves.csv": {
+      "rows": 25551,
+      "max_absolute_numeric_difference": 1.1368683772161603e-13,
+      "non_numeric_exact": true
+    }
+  },
+  "circuit_same_engine_replay": {
+    "daylight_endpoints.csv": {
+      "rows": 4,
+      "max_absolute_numeric_difference": 0.0
+    },
+    "dark_injection_cell_maps.csv": {
+      "rows": 1152,
+      "max_absolute_numeric_difference": 0.0
+    }
+  },
+  "circuit_map_records": 1152,
+  "optional_EL_field_records": 0,
+  "circuit_comparisons": [
+    {
+      "scenario": "reference",
+      "injection_A": 1.4,
+      "daylight_power_loss_pct": 0.0,
+      "label": "0",
+      "max_abs_internal_voltage_change_V": 0.0,
+      "max_abs_cell_current_change_A": 0.0,
+      "terminal_voltage_change_V": 0.0
+    },
+    {
+      "scenario": "reference",
+      "injection_A": 10.0,
+      "daylight_power_loss_pct": 0.0,
+      "label": "0",
+      "max_abs_internal_voltage_change_V": 0.0,
+      "max_abs_cell_current_change_A": 0.0,
+      "terminal_voltage_change_V": 0.0
+    },
+    {
+      "scenario": "one_cell_Rs40",
+      "injection_A": 1.4,
+      "daylight_power_loss_pct": 2.3854889134453994,
+      "label": "FF",
+      "max_abs_internal_voltage_change_V": 0.0031661951815541434,
+      "max_abs_cell_current_change_A": 0.06063060697676004,
+      "terminal_voltage_change_V": 0.07325249565648306
+    },
+    {
+      "scenario": "one_cell_Rs40",
+      "injection_A": 10.0,
+      "daylight_power_loss_pct": 2.3854889134453994,
+      "label": "FF",
+      "max_abs_internal_voltage_change_V": 0.01289258808679461,
+      "max_abs_cell_current_change_A": 1.819961028521457,
+      "terminal_voltage_change_V": 0.32903360075720656
+    },
+    {
+      "scenario": "one_cell_JL80pct",
+      "injection_A": 1.4,
+      "daylight_power_loss_pct": 4.505568700851315,
+      "label": "FF",
+      "max_abs_internal_voltage_change_V": 0.0,
+      "max_abs_cell_current_change_A": 0.0,
+      "terminal_voltage_change_V": 0.0
+    },
+    {
+      "scenario": "one_cell_JL80pct",
+      "injection_A": 10.0,
+      "daylight_power_loss_pct": 4.505568700851315,
+      "label": "FF",
+      "max_abs_internal_voltage_change_V": 0.0,
+      "max_abs_cell_current_change_A": 0.0,
+      "terminal_voltage_change_V": 0.0
+    },
+    {
+      "scenario": "one_cell_J01double",
+      "injection_A": 1.4,
+      "daylight_power_loss_pct": 0.010869636541133154,
+      "label": "V",
+      "max_abs_internal_voltage_change_V": 0.010546750435905694,
+      "max_abs_cell_current_change_A": 0.004227945249030141,
+      "terminal_voltage_change_V": -0.005379423565763375
+    },
+    {
+      "scenario": "one_cell_J01double",
+      "injection_A": 10.0,
+      "daylight_power_loss_pct": 0.010869636541133154,
+      "label": "V",
+      "max_abs_internal_voltage_change_V": 0.012625697521251755,
+      "max_abs_cell_current_change_A": 0.031618427802378335,
+      "terminal_voltage_change_V": -0.006445951336722544
+    }
+  ],
+  "scope": "same-equation SDM and same-engine synthetic circuit-model verification; no empirical validation, optical calibration, or independent cohort"
+}
