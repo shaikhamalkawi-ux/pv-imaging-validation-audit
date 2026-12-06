@@ -1,0 +1,12 @@
+{
+  "status": "PASS_HIGH_PRECISION_INDEPENDENT",
+  "decimal_digits": 50,
+  "readout_checks": 980,
+  "label_checks": 140,
+  "full_parameter_alias_checks": 270,
+  "closed_box_checks": 64,
+  "max_relative_readout_difference": 1.3344960414172653e-14,
+  "max_achieved_radius_discrepancy": 1.2379148376847502e-12,
+  "minimum_positive_label_margin_log": 0.040144426005290286,
+  "scope": "checks persisted witnesses only; not global search or measurement calibration"
+}

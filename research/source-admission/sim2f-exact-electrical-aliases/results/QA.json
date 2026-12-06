@@ -1,0 +1,73 @@
+{
+  "status": "PASS_CONDITIONAL_MODEL_ALIAS_AND_WITNESSES_ONLY",
+  "parent_replay_records": 850,
+  "max_parent_relative_readout_difference": 5.6141706610386644e-14,
+  "exact_pairs": 54,
+  "exact_rational_parameter_equalities": 108,
+  "different_unique_labels": 54,
+  "curve_points": 27054,
+  "max_curve_current_difference_A": 1.4210854715202004e-14,
+  "max_parameter_relative_difference": 2.2364364240811635e-16,
+  "max_alias_independent_pvlib_relative_difference": 2.029560550447222e-14,
+  "continuous_witnesses": 16,
+  "optimizer_successes": 16,
+  "max_continuous_independent_pvlib_relative_difference": 2.5266704628537857e-14,
+  "models": [
+    {
+      "model": "Canadian_Solar_Inc__CS5P_220M",
+      "exact_pairs": 27,
+      "different_label_pairs": 27,
+      "label_pair_counts": {
+        "I/FF": 27
+      },
+      "A_loss_pct_range": [
+        4.841357982140659,
+        20.71602618269389
+      ],
+      "B_loss_pct_range": [
+        0.10680484673457613,
+        0.6571000523989401
+      ],
+      "finite_grid_radius": 0.09817388351650091,
+      "best_achieved_continuous_radius": 0.04430320498991894,
+      "reduction_pct": 54.872718280037766,
+      "best_seed_rank": 7,
+      "state_A": "reference",
+      "state_B": "IL_reduction_15",
+      "optimizer_successes": 8,
+      "refined_witnesses": 8
+    },
+    {
+      "model": "Canadian_Solar_Inc__CS6P_220M",
+      "exact_pairs": 27,
+      "different_label_pairs": 27,
+      "label_pair_counts": {
+        "I/FF": 27
+      },
+      "A_loss_pct_range": [
+        4.815478492722991,
+        20.48532351916692
+      ],
+      "B_loss_pct_range": [
+        0.05746984455847759,
+        0.3382050630326816
+      ],
+      "finite_grid_radius": 0.19296568580369744,
+      "best_achieved_continuous_radius": 0.053996458342658676,
+      "reduction_pct": 72.01758534541271,
+      "best_seed_rank": 4,
+      "state_A": "Rs_increase_01",
+      "state_B": "IL_reduction_15",
+      "optimizer_successes": 8,
+      "refined_witnesses": 8
+    }
+  ],
+  "scope": "CEC effective irradiance and frozen synthetic perturbation rules only; exact structural alias in model, achieved numerical witnesses not global optima; no empirical, optical or calibrated measurement conclusion",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "pvlib": "0.15.0"
+  }
+}
