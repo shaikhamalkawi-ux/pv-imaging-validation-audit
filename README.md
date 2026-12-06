@@ -7,6 +7,7 @@
 - [Public research companion: code, worked example and verification](research/r244/)
 - [Live paired-loss / assignment calculator](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/)
 - [Live conditional inspection-list planner](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/inspection/)
+- [Live electrical readout certificate — R253 independent extension](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/certificate/) · [Source and tests](research/r253/)
 
 The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
 
