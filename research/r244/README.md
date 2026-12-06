@@ -9,6 +9,8 @@
 
 Both tools use synthetic or user-supplied inputs and run in the browser; they do not send inputs to a server.
 
+Independent later research extension: [R253 electrical readout certificate](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/certificate/) ([source and tests](../r253/)). This is not a result incorporated into the adopted manuscript.
+
 ## Interface and reproducibility policy
 
 HTML with client-side JavaScript is the primary public application interface. The published HTML tools run locally in the browser without a Python server, installation or account. Python is reserved for scientific data processing, empirical reproduction and verification. Keep mathematical tests and public-safe example inputs alongside the browser tools. Preserve the manuscript's public code and application links in subsequent editorial revisions, and verify deployment before release. Do not publish restricted data, private records, unpublished manuscripts or upstream material with unresolved rights.
