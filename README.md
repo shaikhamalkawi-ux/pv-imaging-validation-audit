@@ -9,6 +9,7 @@
 - [Live conditional inspection-list planner](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/inspection/)
 - [Live electrical readout certificate — R253 independent extension](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/certificate/) · [Source and tests](research/r253/)
 - [External source-admission audit: OptimalPV](research/source-admission/optimalpv/) — executable Python checks; R256 validation remains on hold.
+- [Swiss reference-record sensitivity](research/source-admission/swiss-reference/) — exact rational replay; physical identity reconciliation and longitudinal EL validation remain on hold.
 
 The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
 
