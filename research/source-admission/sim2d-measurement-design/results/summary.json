@@ -1,0 +1,25 @@
+{
+  "status": "PASS_CONDITIONAL_CATALOGUE_ONLY",
+  "patterns": 6,
+  "pairs": 15,
+  "channels": 7,
+  "nonempty_subsets": 127,
+  "sensitivity_radii": [
+    "0",
+    "0.0001",
+    "0.001",
+    "0.01",
+    "0.05",
+    "0.1",
+    "0.2",
+    "0.5",
+    "1"
+  ],
+  "all_family_radius_log": "0.1506794228029665630536428804095",
+  "endpoint_radius_log": "0.1506794228029665630536428804095",
+  "fixed_voltage_radius_log": "0.022115333161429078180990693002",
+  "best_singleton": "Pmax",
+  "best_fixed_voltage_singleton": "V90",
+  "max_subset_critical_radius_change_from_tight_fixed_readouts": "6.07755899793631580525E-11",
+  "scope": "finite synthetic scenario identity only; all five perturbed scenarios FF; no empirical uncertainties, real EL images, fault causes or general measurement sufficiency"
+}

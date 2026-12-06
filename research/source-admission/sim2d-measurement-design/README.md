@@ -1,0 +1,30 @@
+# 32b PV — SIM2-D: conditional illuminated-readout selection
+
+**Status: PASS_CONDITIONAL_CATALOGUE_ONLY.** A distinct R256 evidence-gate extension, not a promoted research version. Adopted R244-P1, R255, and all public application URLs/results remain unchanged. No new empirical cohort, calibrated optical model, or MATLAB/Simscape execution.
+
+## Scientific question and design
+Can a finite set of illuminated terminal electrical observations separate the six frozen SIM2-C circuit states that have the same modeled dark electrical response? The six states include reference and five spatial photocurrent distributions. All five perturbations are FF-dominant. Thus this is **finite scenario identity**, not a gain in FF classification, nor recovery of an arbitrary defect location. No new parameter fitting. The recovered 144-half-cell circuit has 3 series sections, each with two parallel 24-cell halfstrings and bypass elements. At fixed T and zero illumination the varied photocurrent term vanishes; dark invariance is a property of this model, not a statement about actual optical EL images.
+
+Seven candidate observables: inherited Isc, Voc, Pmax and terminal voltage measured at 25%, 50%, 75%, 90% of the same frozen reference Isc, at 1 sun and 25 °C. Reference Isc is 13.999992245911129 A, so the 90% current setpoint is 12.599993021320016 A. Pmax is one derived readout, **not** a claim that it is one primitive acquisition; a curve sweep or MPPT determination may be required. Fixed-current voltage requires a known, stabilized current and comparable illumination/temperature. No acquisition-cost comparison was made.
+
+## Mathematics and findings
+For positive observable x define z=100 ln(x_ref/x_s). For conditional Cartesian boxes around two candidate centers, with the same absolute radius e in each selected log coordinate, the closed boxes are disjoint exactly when some selected coordinate differs by more than 2e. For a nonempty subset S, the critical radius is half the smallest, across the 15 distinct candidate pairs, maximum coordinate difference on S. Complete separation holds only below the critical radius. Equality remains ambiguous. The values are simulated center separations, not actual uncertainty. Log calculations use Decimal precision 50, then round to 30 decimal places and perform exact rational comparisons on those stored coordinates. The tightened root-tolerance replay varies the fixed-current voltage values, not the frozen endpoints; earlier endpoint convergence is separately recorded.
+
+- All 127 nonempty subsets enumerated. Best singleton Pmax and best complete-family radius: 0.1506794228029665630536428804095 log units. No other channel increases the bottleneck within this fixed catalogue and common log-radius metric. Pmax alone separates all six states for radii strictly below this threshold. The corresponding *separate* equal absolute physical-radius test is strictly below 0.8649688166899 W (not an inferred sensor accuracy).
+- Best single voltage among the four sampled points: V90. Entire four-voltage family has the same critical radius 0.022115333161429078180990693002 log units; its absolute physical-radius threshold is 0.010038313518373 V. This is not an optimum over all possible operating points.
+- At common log radii 0.001 and 0.01, Pmax and V90 are feasible singletons. At 0.05 and 0.1 only Pmax is a feasible singleton. At 0.2 all seven channels together still leave two ambiguous pairs. The bottleneck pair for the full family is the two same-halfstring versus two distinct-section photocurrent patterns; their modeled Pmax difference is 1.7299376333798 W.
+- These conclusions are conditional on six candidate centers, matched illumination/temperature, model assumptions, independent justification of the error box, and the specified channel set. Different candidate libraries, operating points, anisotropic errors, model errors or calibration can change them. Even perfect finite-catalogue discrimination does not establish a physical cause, field readiness, a universal need for EL, or empirical imaging benefit. Solver convergence is not a certified enclosure of model error.
+
+## Reproduce
+Parent SIM2-C controlled ZIP SHA-256: `85aa1c2a671a0302bdcf3ee3b0ef384081bc33e54cb8b0510a5d63f3200004e4`. The author-controlled archive includes the exact parent ZIP; the public repository does not redistribute it. The scripts verify the parent ZIP hash and CRC before reading the recovered circuit equations and inputs. Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0. No upstream circuit solver imported during the new readout computation. Run:
+
+```
+bash reproduce.sh /path/to/SIM2C.zip /path/to/new_results
+```
+
+24 new illuminated operating points solved with two root tolerances. Independent checks: 210 direct high-precision pair-log gaps, 762 exact stored-coordinate boundary checks, 40,230 box-intersection checks, 7 physical-radius checks. Max relative difference between root-tolerance solutions 2.563471667501815e-10; max power balance residual 8.128608897095546e-12 W. All 12 generated primary result files matched byte-for-byte on a separate clean replay. The original parent fine-grid replay limitation remains unchanged; it was not rerun here. `PROTOCOL.md` was written before the new fixed-current solve. Absolute-radius comparison is a secondary interpretation of the stored centers; no assumed instrument radii are admitted.
+
+Public HTML companion: https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/ . R244-P1 is an author-review manuscript, not redistributed here. Preserve original source evidence and the independent Sandia/INFINITY admission gates. No general reuse license granted here.
+
+## Public decision replay (no parent ZIP required)
+The retained `results/raw_readouts.csv`, `results/fixed_current_QA.csv`, and `results/measurement_metadata.json` are synthetic. Copy them into an empty results directory; run `python code/analyze.py results_dir` and `python code/verify.py results_dir`. This reproduces the finite-set arithmetic and verification; the full electrical readout solver requires the author-controlled parent ZIP specified above.

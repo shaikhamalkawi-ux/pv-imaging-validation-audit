@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "files": 12,
+  "byte_identical": {
+    "QA_INDEPENDENT.json": true,
+    "all_subsets.csv": true,
+    "best_by_cardinality.csv": true,
+    "fixed_current_QA.csv": true,
+    "log_coordinates.csv": true,
+    "measurement_metadata.json": true,
+    "minimum_channels.csv": true,
+    "pair_gaps.csv": true,
+    "raw_readouts.csv": true,
+    "singleton_physical_radius.csv": true,
+    "summary.json": true,
+    "unresolved_full_family_pairs.csv": true
+  }
+}

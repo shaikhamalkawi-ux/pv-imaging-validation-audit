@@ -1,0 +1,28 @@
+family,radius_log,min_channels,feasible_min_subsets,full_family_ambiguous_pairs,tight_feasible_mask_count,nominal_feasible_mask_count
+endpoints,0,1,Isc; Voc; Pmax,0,7,7
+endpoints,0.0001,1,Pmax,0,4,4
+endpoints,0.001,1,Pmax,0,4,4
+endpoints,0.01,1,Pmax,0,4,4
+endpoints,0.05,1,Pmax,0,4,4
+endpoints,0.1,1,Pmax,0,4,4
+endpoints,0.2,INFEASIBLE,,2,0,0
+endpoints,0.5,INFEASIBLE,,7,0,0
+endpoints,1,INFEASIBLE,,10,0,0
+fixed_voltage,0,1,V25; V50; V75; V90,0,15,15
+fixed_voltage,0.0001,1,V75; V90,0,12,12
+fixed_voltage,0.001,1,V90,0,8,8
+fixed_voltage,0.01,1,V90,0,8,8
+fixed_voltage,0.05,INFEASIBLE,,1,0,0
+fixed_voltage,0.1,INFEASIBLE,,4,0,0
+fixed_voltage,0.2,INFEASIBLE,,6,0,0
+fixed_voltage,0.5,INFEASIBLE,,6,0,0
+fixed_voltage,1,INFEASIBLE,,10,0,0
+all,0,1,Isc; Voc; Pmax; V25; V50; V75; V90,0,127,127
+all,0.0001,1,Pmax; V75; V90,0,112,112
+all,0.001,1,Pmax; V90,0,96,96
+all,0.01,1,Pmax; V90,0,96,96
+all,0.05,1,Pmax,0,64,64
+all,0.1,1,Pmax,0,64,64
+all,0.2,INFEASIBLE,,2,0,0
+all,0.5,INFEASIBLE,,5,0,0
+all,1,INFEASIBLE,,10,0,0

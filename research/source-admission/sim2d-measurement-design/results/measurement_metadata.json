@@ -1,0 +1,24 @@
+{
+  "parent_sha256": "85aa1c2a671a0302bdcf3ee3b0ef384081bc33e54cb8b0510a5d63f3200004e4",
+  "channels": [
+    "Isc",
+    "Voc",
+    "Pmax",
+    "V25",
+    "V50",
+    "V75",
+    "V90"
+  ],
+  "reference_Isc_A": 13.999992245911129,
+  "fixed_current_A": {
+    "V25": 3.499998061477782,
+    "V50": 6.999996122955564,
+    "V75": 10.499994184433346,
+    "V90": 12.599993021320016
+  },
+  "temperature_C": 25,
+  "illumination_suns": 1,
+  "inherited_endpoint_fine_relative_difference": 2.849600157538809e-10,
+  "endpoint_values": "inherited; fine_ columns equal inherited endpoints; actual parent convergence reported separately",
+  "scope": "same frozen synthetic circuit; no physical accuracy or optical inference"
+}
