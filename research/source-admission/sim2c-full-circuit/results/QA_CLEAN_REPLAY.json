@@ -1,0 +1,17 @@
+{
+  "status": "PASS_PRIMARY_REPLAY_ONLY",
+  "files": 10,
+  "byte_identical": {
+    "QA_EXTENSION.json": true,
+    "QA_RECONSTRUCTION.json": true,
+    "convergence.csv": true,
+    "dark_map_comparison.csv": true,
+    "daylight_direct.csv": true,
+    "historical_endpoint_comparison.csv": true,
+    "network_balance.csv": true,
+    "network_parameters.json": true,
+    "spatial_dark_invariance.csv": true,
+    "spatial_photocurrent_sensitivity.csv": true
+  },
+  "fine_grid_stage": "Executed in original working directory; second full clean fine-grid pass did not complete within execution limit."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "fine_grid_points": 481,
+  "patterns": 6,
+  "dark_conditions": 24,
+  "cell_records": 3456,
+  "max_relative_endpoint_difference": 2.849600157538809e-10,
+  "max_loss_difference_pp": 2.7280145253882893e-08,
+  "max_dark_difference": 7.105427357601002e-15,
+  "scope": "same equations; independent finer numerical grid and tighter root tolerance, no global optimality proof"
+}

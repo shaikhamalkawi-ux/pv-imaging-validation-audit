@@ -1,0 +1,13 @@
+{
+  "status": "PASS_CONDITIONAL_MODEL_ONLY",
+  "patterns": 6,
+  "nonreference_patterns": 5,
+  "dark_conditions": 24,
+  "cell_records": 3456,
+  "max_dark_difference": 7.105427357601002e-15,
+  "daylight_loss_range_pct": [
+    0.30361285791652426,
+    4.505571832651134
+  ],
+  "scope": "same aggregate JL decrement redistributed in fixed synthetic circuit at fixed T; dark source multiplied by zero; no optical inference, measured uncertainty, or fault causation"
+}

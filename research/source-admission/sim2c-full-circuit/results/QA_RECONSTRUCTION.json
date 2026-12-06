@@ -1,0 +1,22 @@
+{
+  "status": "PASS_DIRECT_EQUATION_RECONSTRUCTION",
+  "endpoints": 16,
+  "maps": 1152,
+  "max_relative_endpoint_difference": 6.168599935207377e-06,
+  "max_internal_V_difference": 2.662886880178128e-05,
+  "max_cell_current_A_difference": 0.0004913889958486628,
+  "max_terminal_V_difference": 0.0019172785537335812,
+  "max_convergence_relative_difference": 2.849438172013051e-10,
+  "max_KCL_A": 0,
+  "max_KVL_V": 1.0089706847793423e-12,
+  "max_power_balance_W": 6.59383658785373e-12,
+  "max_cell_equation_residual_A": 2.519531250300133e-10,
+  "labels_equal": true,
+  "comparison_thresholds": {
+    "relative_endpoint": 0.0005,
+    "internal_V": 0.0001,
+    "cell_current_A": 0.001,
+    "terminal_V": 0.01
+  },
+  "scope": "same locked circuit equations, independent numerical solver; not optical or empirical validation"
+}
