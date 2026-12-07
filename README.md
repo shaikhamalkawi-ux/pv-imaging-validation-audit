@@ -18,6 +18,7 @@
 - [SIM2-D conditional illuminated measurement design](research/source-admission/sim2d-measurement-design/) — finite six-state catalogue, seven channels, 127 subsets, exact conditional box-separation verification; no calibrated error or empirical claim.
 - [SIM2-E environmental reference sensitivity](research/source-admission/sim2e-environmental-reference/) — 850 modeled cases across two CEC records, finite environmental grids and conditional measurement subsets; no empirical validation.
 - [SIM2-F exact electrical aliases](research/source-admission/sim2f-exact-electrical-aliases/) — algebraic CEC observation equivalence, 54 constructed I/FF pairs, 16 continuous-environment witnesses; synthetic model scope only.
+- [SIM2-G reference-relative loss identification](research/source-admission/sim2g-reference-loss/) — sharp conditional loss interval on a fixed CEC parameter orbit, repeated-measurement scaling invariance, and targeted literature review; distinct estimand from the adopted paper.
 
 The current manuscript companion is distinct from the historical R57 working archive below. The interactive examples are synthetic; no third-party raw data or unpublished paper is redistributed. See the companion README for scope, official sources and reproduction limits.
 
