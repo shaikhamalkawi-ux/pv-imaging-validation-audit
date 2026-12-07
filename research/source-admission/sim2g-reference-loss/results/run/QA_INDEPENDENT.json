@@ -1,0 +1,12 @@
+{
+  "status": "PASS_INDEPENDENT_50_DIGIT",
+  "orbit_loss_checks": 594,
+  "intervals": 216,
+  "interval_endpoint_midpoint_radius_checks": 864,
+  "monotonic_checks": 540,
+  "nested_interval_families": 54,
+  "max_orbit_loss_difference_pp": 3.946273095982055e-13,
+  "max_interval_quantity_difference_pp": 3.946273095982055e-13,
+  "precision_digits": 50,
+  "scope": "high precision numerical audit, not a roundoff enclosure; exact interval follows from analytic monotonicity"
+}

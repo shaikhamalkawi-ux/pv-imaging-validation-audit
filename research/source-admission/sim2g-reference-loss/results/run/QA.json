@@ -1,0 +1,19 @@
+{
+  "status": "PASS_CONDITIONAL_ORBIT_ONLY",
+  "parent_archive_sha256": "45e1bd8b2af7f2e5245a26675331e6ad7b324e1b91c27f378f01581aa1ecf9cb",
+  "parents": 54,
+  "orbit_points": 594,
+  "intervals": 216,
+  "rational_invariant_checks": 2052,
+  "strict_monotone_adjacent_checks": 540,
+  "repeated_measurement_invariant_checks": 324,
+  "max_relative_effective_parameter_difference": 3.634507856092526e-16,
+  "max_relative_pvlib_endpoint_difference": 2.521292415883771e-14,
+  "max_relative_parent_observed_endpoint_difference": 2.7093545288788158e-15,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pvlib": "0.15.0"
+  },
+  "scope": "exact model parameter orbit at known temperature; no general measured-IV inverse, calibrated uncertainty, optical or empirical claim"
+}
