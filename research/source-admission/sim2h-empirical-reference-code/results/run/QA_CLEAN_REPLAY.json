@@ -1,0 +1,48 @@
+{
+  "status": "PASS_CLEAN_REPLAY",
+  "files": 8,
+  "identical_files": 8,
+  "details": [
+    {
+      "file": "QA.json",
+      "sha256": "a2acc904ab2c27baf39b90ef1f9b08ad58c884befaf762461f45bd232c06047c",
+      "identical": true
+    },
+    {
+      "file": "QA_INDEPENDENT.json",
+      "sha256": "5c2640a4462ce87665810e9a3333e4ae15c8f6bf90fe0406139cddbc51405382",
+      "identical": true
+    },
+    {
+      "file": "comparisons.csv",
+      "sha256": "75158ada73773f880665fee3257d5fb681cd05e6427561c069f6652cf358b41b",
+      "identical": true
+    },
+    {
+      "file": "fixed_trace_intervals.csv",
+      "sha256": "0d214a6e55a21afab7ac516010d5a2a4c92ac4655b7542f9294c106de5c1dc2d",
+      "identical": true
+    },
+    {
+      "file": "joint_key_results.csv",
+      "sha256": "c2c1d7b5f95c9c34504c2e45bf97a7d154ee20b3b72509c8561d379ab578b3eb",
+      "identical": true
+    },
+    {
+      "file": "largest_interval_witnesses.csv",
+      "sha256": "6ad0cea3709bf0d8e663745339f8de7645b44f38c7dc55fcc63759668a7d15f4",
+      "identical": true
+    },
+    {
+      "file": "sample_support.csv",
+      "sha256": "b41d97d8c8d6ee4c4c138ee50c69e5f47b4d985b2876b303c29677ae4f0dbdba",
+      "identical": true
+    },
+    {
+      "file": "summary.csv",
+      "sha256": "b5ecd608dece699b31563b18a186439b6daa525662ceef169ae4b3f8ff1bd789",
+      "identical": true
+    }
+  ],
+  "scope": "same locked original archives; fresh endpoint verification and counterfactual reference-code calculation"
+}

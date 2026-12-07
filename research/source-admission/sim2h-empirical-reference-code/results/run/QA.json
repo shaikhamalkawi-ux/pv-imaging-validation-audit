@@ -1,0 +1,19 @@
+{
+  "status": "PASS_FINITE_REFERENCE_CODE_DELETION_ONLY",
+  "r254_manifest_entries": 35,
+  "r255_manifest_entries": 27,
+  "exact_nested_r254": true,
+  "condition_keys": 620,
+  "physical_samples": 20,
+  "configurations": 4,
+  "stored_endpoint_rows": 4680,
+  "matched_alternative_parent_checks": 22320,
+  "max_parent_q_difference": 8.526512829121202e-13,
+  "comparison_rows": 111600,
+  "fixed_trace_intervals": 7440,
+  "joint_key_records": 2480,
+  "mean_sample_matched_singleton_fraction": 0.984,
+  "mean_sample_deleted_singleton_fraction": 0.034999999999999996,
+  "cells_with_restored_singleton": 20,
+  "scope": "counterfactual finite reference-record choice; not inferred physical irradiance ambiguity, uncertainty, or EL value"
+}

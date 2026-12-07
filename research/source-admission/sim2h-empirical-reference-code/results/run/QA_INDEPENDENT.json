@@ -1,0 +1,20 @@
+{
+  "status": "PASS_INDEPENDENT_RAW_ELECTRICAL_AND_FINITE_SET_REPLAY",
+  "source_parts": 10,
+  "source_zip_bytes": 856972907,
+  "source_crc": "PASS",
+  "source_iv_members": 1560,
+  "stored_trace_endpoints": 4680,
+  "endpoint_scalar_values": 18720,
+  "max_absolute_endpoint_difference": 7.105427357601002e-15,
+  "max_relative_endpoint_difference": 4.86916780689828e-15,
+  "independent_pair_checks": 111600,
+  "max_loss_absolute_difference_pp": 1.6484591469634324e-12,
+  "max_log_absolute_difference": 1.1271539257506902e-12,
+  "interval_scalar_checks": 59520,
+  "midpoint_candidate_checks": 133920,
+  "max_interval_discrepancy_pp": 1.5916157281026244e-12,
+  "independent_joint_label_set_checks": 4960,
+  "summary_scalar_checks": 4712,
+  "scope": "independent replay of existing source traces and finite deletion stress test; not independent physical evidence"
+}
