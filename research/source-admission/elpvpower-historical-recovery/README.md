@@ -22,3 +22,18 @@ One R191 verification JSON differs because its historical version contains three
 These replays concern existing observations and dependent repeated splits of ten target T1 modules. The source-order phase proxy is not authenticated physical load/release. Neither optical calibration nor field-level benefit nor independent external generalization is established. Later R192–R216 stages and other final-manuscript endpoint models have not been exhaustively recovered or rerun by this gate.
 
 The controlled recovery archive contains the five recovered historical packages, current replay outputs, source manifest, execution logs, independent verification script, SHA comparison ledger, and QA. Clean-extraction verification passed 89 manifest entries. No source PNGs, individual source-derived records, rosters, or private archive contents are released on this page.
+
+
+## Independent reconstruction of selected S2–S4 results — 8 December 2026
+
+The exact R185 feature matrix and R186 pressure-level rosters recovered in the earlier audit were linked to the adopted R244 source. A bounded search did not locate the original R192–R211 executable packages; subsequent historical stages have not been exhaustively searched. The new code is an independent reconstruction from the documented method, not an original historical executable.
+
+All 102 selected displayed numeric/count checks match R244 at the published display precision, including repeated section-specific displays. A clean-extraction replay produced 18/18 byte-identical result files. The reconstructed analysis includes:
+
+- 110 centered normal-equation model comparisons (maximum prediction difference 2.0464e-12 pp).
+- 2,400 finite model/roster/swap-budget cells and 112,032 repeated candidate scenarios; exact subset enumeration agrees with the reconstructed budget solver (maximum discrepancy zero). Anchor mean-invariance discrepancy at most 1.4211e-14 pp.
+- 527 repeated test-pair appearances (210 distinct pairs from ten T1 modules). The primary pressure-only endpoint MAE is 1.062758 pp, the EL assignment MAE is 1.072905 pp, and 476/527 orderings are correct. The 51 incorrect orderings include 21 with positive absolute-loss overlap and 38 with positive squared-loss penalty.
+- The nested reference-threshold envelope uses 4,743 repeated inner residuals and covers 515/527 observed outer pair means; 333 potential first views meet the conditional resolution criterion, with no observed ordering discrepancy. These counts are retrospective, not a calibrated future guarantee.
+- Pruned hypothetical access budgets reproduce 659 (one view plus low-pressure reference), 926 (full pair), and 956 (conservative query all ambiguous). All ten displayed S4 secondary budget entries match, including margin-priority MAE 1.0749/1.0734 pp at 757/853 accesses. The 28.83% access-count reduction is not a measured economic or field acquisition saving.
+
+The controlled archive passed all 34 internal manifest entries and Drive SHA-256 readback. No original images, private rosters, row-level outputs or identifiers are published here. Remaining gates include selected alternative S3 assignment methods, other S4 controls, S7/S9 model sensitivities, exact missing historical source packages and independent matched-state physical evidence. R244-P1 and R255 remain unchanged; R256 independent evidence remains HOLD. No new scientific result version is promoted.
