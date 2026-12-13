@@ -2,6 +2,9 @@
 
 ## Latest 32b PV research companion — Ghassan_Malkawi
 
+- [**PV-EL Inspection Toolkit — open the new standalone app**](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/Ghassan_Malkawi/32b-PV/)
+- [HTML, Excel example, source and tests](Ghassan_Malkawi/32b-PV/toolkit/) — current paper calculations plus separately labelled RA extensions.
+
 [**Ghassan_Malkawi / 32b-PV**](Ghassan_Malkawi/32b-PV/) — 13 December 2026: P18-EP1 paper-aligned source, aggregate evidence, P16 exact proof checks, laboratory/readback methods and separate RA-1, RA-2 and RA2-W1 verification. The full author-review manuscript and controlled empirical inputs remain outside the public companion. Earlier links and working archives are preserved.
 
 ## Current paper companion — 32b PV (historical R244 overview)

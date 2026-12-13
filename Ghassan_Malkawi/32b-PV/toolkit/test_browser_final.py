@@ -1,0 +1,20 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json, tempfile
+p=Path(__file__).parent; checks=[]; limitations=[]
+def ck(n,x):
+    assert x,n
+    checks.append(n)
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']); page=b.new_page(viewport={'width':1440,'height':1000},accept_downloads=True);page.set_default_timeout(3500);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));page.route('**/*',lambda r:r.abort());page.set_content((p/'PV_EL_Inspection_Toolkit.html').read_text());ck('initial render',page.locator('#error').inner_text()=='');page.screenshot(path=str(p/'desktop.png'))
+    for mode in json.loads((p/'examples.json').read_text()):
+        page.evaluate('(id)=>choose(id)',mode);ck(mode+' calculation',page.locator('#error').inner_text()=='' and page.locator('#output .metric').count()>0);expected=page.locator('#output').inner_text();page.locator('#file').set_input_files(str(p/'PV_EL_Example.xlsx'));page.wait_for_function("document.getElementById('importStatus').textContent.includes('Imported') || document.getElementById('error').textContent !== ''");ck(mode+' XLSX import',page.locator('#error').inner_text()=='' and 'Imported' in page.locator('#importStatus').inner_text());ck(mode+' result parity',page.locator('#output').inner_text()==expected);page.evaluate('()=>acceptRows(csvParse(csvText([headers(),...rows])))');page.evaluate('calculate()');ck(mode+' CSV parse round trip',page.locator('#output').inner_text()==expected)
+    # Capture generated Blob bytes independently of OS-level download permission.
+    page.evaluate('''()=>{window.captured=[];const f=URL.createObjectURL;URL.createObjectURL=function(blob){window.captured.push(blob);return f.call(URL,blob)}}''')
+    for id in ['excel','csv','export','json']:
+        page.evaluate('(id)=>document.getElementById(id).click()',id)
+    raw=page.evaluate('''async()=>Array.from(new Uint8Array(await captured[0].arrayBuffer()))''');ck('Excel download payload byte parity',bytes(raw)==(p/'PV_EL_Example.xlsx').read_bytes());ck('input/results/report Blob payloads',page.evaluate('captured.length===4 && captured.slice(1).every(b=>b.size>0)'))
+    page.evaluate("()=>{choose('Inspection');rows[0][2]='-1';clearResult();calculate()}");ck('negative radius rejected','Radius' in page.locator('#error').inner_text());page.evaluate("()=>{choose('Inspection');$('k').value='4';calculate()}");ck('all-selected case','All modules selected' in page.locator('#resultStatus').inner_text());page.evaluate("()=>{choose('RA2_weighted');rows[0][4]='4';rows[1][4]='3';calculate()}");ck('realized positive regret rejected','Infeasible' in page.locator('#resultStatus').inner_text());page.evaluate("()=>{choose('Paired_loss');rows[0][1]='';clearResult();calculate()}");ck('blank numeric input rejected','finite number' in page.locator('#error').inner_text());page.evaluate("()=>{choose('Paired_loss');clearResult()}");ck('stale export disabled',page.locator('#export').is_disabled());page.evaluate("()=>{try{acceptRows([['wrong'],['1']]);return false}catch(e){return true}}")
+    page.evaluate("()=>choose('Paired_loss')");page.set_viewport_size({'width':390,'height':844});page.screenshot(path=str(p/'mobile.png'));ck('mobile no page overflow',page.evaluate('document.documentElement.scrollWidth<=window.innerWidth+1'));ck('no JS exceptions',not errors);ck('zero external requests',not requests);b.close()
+limitations=['The sandbox blocks file:// navigation. The exact delivered HTML was loaded via Chromium set_content with all network requests blocked.','Excel/CSV/result/report Blob generation verified. OS-level saving and public Pages rendering are not claimed by this test.','All examples are synthetic; no empirical dataset replay.']
+(p/'browser_QA.json').write_text(json.dumps({'status':'PASS','checks':len(checks),'details':checks,'limitations':limitations},indent=2)+'\n');print('PASS',len(checks))
