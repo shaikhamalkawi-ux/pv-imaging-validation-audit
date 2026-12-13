@@ -1,8 +1,11 @@
 {
   "status": "PASS",
-  "checks": 39,
+  "checks": 42,
   "details": [
     "initial render",
+    "exact article title",
+    "no personal name in visible app text",
+    "named repository URL retained",
     "Paired_loss calculation",
     "Paired_loss XLSX import",
     "Paired_loss result parity",

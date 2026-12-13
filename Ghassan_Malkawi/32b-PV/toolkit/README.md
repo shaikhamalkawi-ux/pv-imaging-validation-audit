@@ -1,4 +1,6 @@
-# PV-EL Inspection Toolkit — Ghassan Malkawi
+# PV-EL Inspection Toolkit
+
+**Research article:** Electroluminescence for photovoltaic inspection: separating power estimation, observation assignment and module selection
 
 Open **PV_EL_Inspection_Toolkit.html** directly in a recent desktop browser. It is a single self-contained English HTML file, including the example Excel workbook. No server, Python, internet, or external JavaScript is required for calculation. Use the current task's matching worksheet in `PV_EL_Example.xlsx`, retain headers, replace synthetic values, save, and import. CSV import/export is also available. Excel import uses native browser ZIP decompression; if unavailable, save the sheet as CSV. Formula cells and invalid or oversized inputs are rejected; paste values instead. The app accepts up to 5 MB input files. Save the HTML and workbook locally for offline use.
 
