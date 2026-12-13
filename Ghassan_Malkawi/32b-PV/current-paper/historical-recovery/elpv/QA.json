@@ -1,0 +1,98 @@
+{
+  "status": "PASS_SCOPED_HISTORICAL_REPLAY_WITH_DOCUMENTED_R185_NUMERIC_DRIFT",
+  "raw_source": {
+    "part_hashes_pass": 4,
+    "source_files_pass": 722,
+    "prior_dataverse_inventory_pass": 721,
+    "unique_source_paths": 722,
+    "png_count": 719,
+    "crc": "PASS",
+    "exact_coverage": "PASS"
+  },
+  "raw_feature_parity": {
+    "shape": [
+      719,
+      44
+    ],
+    "dtype": "float32",
+    "coordinates": 31636,
+    "nonzero_difference": 0,
+    "images_exact": 719,
+    "max_abs_difference": 0.0,
+    "fresh_npy_sha256": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+    "historical_npy_sha256": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+    "raw_metadata_sha256": "69d0ad11f6a0667d85dfef622a1f3ac67a7d6da908131d09c505ca5fcaccfa90"
+  },
+  "archive_comparison": {
+    "R185": {
+      "compared": 3,
+      "byte_identical": 3
+    },
+    "R186": {
+      "compared": 8,
+      "byte_identical": 8
+    },
+    "R189": {
+      "compared": 10,
+      "byte_identical": 10
+    },
+    "R190": {
+      "compared": 15,
+      "byte_identical": 15
+    },
+    "R191": {
+      "compared": 13,
+      "byte_identical": 12
+    }
+  },
+  "independent_membership": {
+    "R185": {
+      "scenarios": 100,
+      "matched_controls": 1000,
+      "test_row_occurrences": 1010,
+      "physical_target_modules": 10,
+      "all_checks_pass": true
+    },
+    "R186": {
+      "scenarios": 100,
+      "matched_controls": 1000,
+      "test_row_occurrences": 1087,
+      "physical_target_modules": 10,
+      "all_checks_pass": true
+    }
+  },
+  "R185_fit_count": 2400,
+  "R186_primary_fit_count": 3600,
+  "R185_numeric_differences": {
+    "status": "NUMERIC_DIFFERENCE_RETAINED_NOT_BYTE_PARITY",
+    "comparisons": {
+      "EL_features_44": {
+        "rows": 100,
+        "maximum_abs_difference_pp": 6.97544642855874e-05,
+        "archived_mean_contrast_pp": 1.317709138312975,
+        "replay_mean_contrast_pp": 1.3177091396927065
+      },
+      "metadata_pressure": {
+        "rows": 100,
+        "maximum_abs_difference_pp": 1.0658141036401503e-13,
+        "archived_mean_contrast_pp": 0.08593435474620544,
+        "replay_mean_contrast_pp": 0.08593435474620938
+      }
+    }
+  },
+  "R191_nested_selection": {
+    "fits": 3960,
+    "all_ten_choices_match": true,
+    "max_abs_inner_MAE_difference_pp": 4.440892098500626e-16
+  },
+  "R191_qa_json_discrepancy": "Archived pair QA contains three extra nested-selection audit fields not produced by recovered original pair verifier. The nested search was independently rerun in a separate audit, all ten choices and its maximum inner-MAE difference match. Original JSON not overwritten.",
+  "R185_original_full_package": "Initial metadata-only report; comparison of the complete image model uses the contemporaneous image-run CSV retained in R186 input. No byte parity claimed for the 200-row model error table.",
+  "later_R192_to_R216": "Not searched exhaustively or replayed here. No claim that every final manuscript endpoint model is recovered.",
+  "scope": "719-image raw PNG-to-R185-feature replay and selected R185/R186/R189/R190/R191 historical models; no new sample or field-validation result. R244-P1/R255 unchanged. R256 remains HOLD.",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

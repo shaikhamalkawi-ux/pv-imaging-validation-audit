@@ -1,0 +1,112 @@
+{
+  "independent_cost_false_nonzero": {
+    "assignment": [
+      0,
+      1
+    ],
+    "coupled_sum": 0,
+    "forecast": [
+      0,
+      0
+    ],
+    "independent_sum": 1,
+    "loss": 1,
+    "lower": [
+      0,
+      0
+    ],
+    "upper": [
+      0,
+      1
+    ]
+  },
+  "l1_midpoint": {
+    "forecast": [
+      1,
+      2
+    ],
+    "lower": [
+      0,
+      1
+    ],
+    "midpoint_assignment": [
+      0,
+      1
+    ],
+    "midpoint_sum_regret": 2,
+    "optimal_assignment": [
+      1,
+      0
+    ],
+    "optimal_sum_regret": 0,
+    "upper": [
+      2,
+      1
+    ]
+  },
+  "l2_midpoint": {
+    "forecast": [
+      0,
+      1,
+      2
+    ],
+    "lower": [
+      0,
+      1,
+      0
+    ],
+    "midpoint_assignment": [
+      0,
+      1,
+      2
+    ],
+    "midpoint_sum_regret": 4,
+    "optimal_assignment": [
+      0,
+      2,
+      1
+    ],
+    "optimal_sum_regret": 2,
+    "upper": [
+      1,
+      1,
+      2
+    ]
+  },
+  "nested_pair_l1_mean": {
+    "forecast": [
+      0,
+      1
+    ],
+    "lower": [
+      -10.0,
+      0.2
+    ],
+    "midpoint_order_mean_regret": 0.8,
+    "other_mean_regret": 0.19999999999999996,
+    "upper": [
+      2.0,
+      0.2
+    ]
+  },
+  "zero_l1_nonzero_l2": {
+    "assignment": [
+      1,
+      0
+    ],
+    "forecast": [
+      1,
+      2
+    ],
+    "l1_sum": 0,
+    "l2_sum": 2,
+    "lower": [
+      0,
+      0
+    ],
+    "upper": [
+      0,
+      1
+    ]
+  }
+}

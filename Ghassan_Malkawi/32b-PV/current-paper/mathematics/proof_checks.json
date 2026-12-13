@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": {
+    "pair_absolute_geometry": 4356,
+    "pair_squared_geometry": 4356,
+    "midpoint_squared_difference": 4356,
+    "zero_penalty_boundary": 4356,
+    "reference_action_witness": 22308,
+    "midpoint_lower_bound": 11154,
+    "midpoint_attainment": 66,
+    "query_allocation": 600,
+    "common_assignment_extrema": 500,
+    "common_assignment_invariant_sign": 500,
+    "separate_assignment_extrema": 500,
+    "adverse_vertex": 2120,
+    "all_selected": 100,
+    "threshold_minimax": 359,
+    "strict_separation": 2020,
+    "weak_separation": 2020,
+    "radius_swap_formula": 600,
+    "radius_inversion": 600,
+    "midpoint_minimax": 600,
+    "zero_tolerance_half_gap": 150
+  },
+  "total_assertion_groups": 61621,
+  "scope": "exact finite-case verification of algebra, not a proof of empirical validity; no model fits"
+}

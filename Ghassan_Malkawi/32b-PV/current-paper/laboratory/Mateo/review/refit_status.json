@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  },
+  "refits": {
+    "fits": 40,
+    "predictions": 1672,
+    "pair_identity_checks": 11376,
+    "pair_rows": 45504
+  },
+  "scope": "refit Polenghi from saved features only; original Colab unchanged"
+}

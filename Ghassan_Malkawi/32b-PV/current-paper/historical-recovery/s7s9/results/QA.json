@@ -1,0 +1,28 @@
+{
+  "direct_scoring_checks": 36552,
+  "elpv_max_roster_MAE_difference_pp": 4.440892098500626e-16,
+  "elpv_outside_reference_span": 66,
+  "elpv_prior_roster_MAE_comparisons": 300,
+  "historical_elpv_seven_variants_identity": "HOLD: not enumerated; all 8 candidate omissions reported",
+  "input_hashes": {
+    "R185_PRIVATE_EL_features_719x44.npy.bin": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+    "R186_PRIVATE_pressure_heldout_rosters.json": "ee1a41cc3de31f1393f2bf451e95a23a8c3539c50da55f03cc9414546c1f6f54",
+    "data.csv": "69d0ad11f6a0667d85dfef622a1f3ac67a7d6da908131d09c505ca5fcaccfa90",
+    "elpv_S2_S4_endpoint_metrics.csv": "f0ca31e1d1300add50c1a85a0403100e1032637c8eca0b462d7f20808e842f3d",
+    "elpv_pair_rosters.csv": "912157a10b02b525db55b748d19726aede857419eb46538c5c14ed59f486ab12",
+    "ucf_R238_predictions.csv": "91a8e94c71a69fb49aa07567c3df17210624444ae474dc76e464b5eaa10acf0f",
+    "ucf_features_and_targets.csv": "b55c9395a1f34730431da0a45eeaa6e67d70378b36bfc31acac2968c0f1208ad"
+  },
+  "max_kernel_difference_pp": 6.536993168992922e-13,
+  "max_scoring_difference": 1.4876988529977098e-13,
+  "s7_additional_ridge_fits": 48,
+  "s7_candidate_intervals": 392,
+  "s7_candidate_predictions": 6136,
+  "s7_max_witness_difference": 2.2737367544323206e-13,
+  "s7_witnesses": 1568,
+  "s9_configurations": 60,
+  "s9_predictions": 12140,
+  "s9_primary_fits": 162,
+  "ucf_R238_max_MAE_difference_pp": 4.260480856999038e-14,
+  "ucf_R238_prediction_MAE_comparisons": 240
+}

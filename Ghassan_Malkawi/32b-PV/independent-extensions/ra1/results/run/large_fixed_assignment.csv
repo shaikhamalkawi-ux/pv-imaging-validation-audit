@@ -1,0 +1,9 @@
+n,loss,sum_regret,mean_regret,witness_match
+10,MAE,234,23.4,True
+10,MSE,21420,2142.0,True
+25,MAE,1258,50.32,True
+25,MSE,119020,4760.8,True
+50,MAE,3200,64.0,True
+50,MSE,301072,6021.44,True
+100,MAE,6546,65.46,True
+100,MSE,602390,6023.9,True

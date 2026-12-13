@@ -1,6 +1,10 @@
 # PV Imaging Validation Audit — Project 99pv
 
-## Current paper companion — 32b PV
+## Latest 32b PV research companion — Ghassan_Malkawi
+
+[**Ghassan_Malkawi / 32b-PV**](Ghassan_Malkawi/32b-PV/) — 13 December 2026: P18-EP1 paper-aligned source, aggregate evidence, P16 exact proof checks, laboratory/readback methods and separate RA-1, RA-2 and RA2-W1 verification. The full author-review manuscript and controlled empirical inputs remain outside the public companion. Earlier links and working archives are preserved.
+
+## Current paper companion — 32b PV (historical R244 overview)
 
 **When does electroluminescence add electrical information? Separating power magnitude and observation assignment in photovoltaic modules**
 

@@ -1,0 +1,22 @@
+{
+  "appearances": 527,
+  "distinct_pairs": 210,
+  "input_role": "Retrospective stipulated common-radius boxes centered on measured sorted endpoints. No real uncertainty admitted. No EL benefit or image-acquisition savings inferred.",
+  "max_difference": 2.2737367544323206e-13,
+  "modules": 10,
+  "per_loss_corner_formula_matching_checks": 9486,
+  "radii_pp": [
+    0,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8
+  ],
+  "rosters": 100,
+  "source_sha256": "1dfdbbd21ab73298db327d531836f02cbb25fdec137f7fa84b467a4ea93af87a",
+  "status": "PASS_CONDITIONAL_STIPULATED_BOX_ONLY"
+}

@@ -1,0 +1,12 @@
+{
+  "all_budget_monotone": 4500,
+  "instances": 2250,
+  "loss_cases": 4500,
+  "no_query_checks": 4500,
+  "one_query_checks": 9000,
+  "one_query_zero_without_zero_query": 148,
+  "reveal_grid_points_checked": 33000,
+  "strict_one_query_gain": 766,
+  "tolerance_checks": 27000,
+  "zero_forecast_gap_checks": 1800
+}

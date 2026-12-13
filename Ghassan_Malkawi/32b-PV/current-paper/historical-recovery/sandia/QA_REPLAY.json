@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "primary_fits": {
+    "R53": 400,
+    "R173": 2400,
+    "O5": 4340,
+    "R181": 760,
+    "R182": 832
+  },
+  "total_primary_fits": 8732,
+  "additional_R181_sentinel_fits": 4,
+  "byte_identical_csv_count": 20,
+  "checks": [
+    {
+      "experiment": "R53",
+      "table": "predictions.csv",
+      "sha256": "38aee0b1b2348a3acedb039ce3ac3e024abc53e5653e84628d23ac07574a79cf",
+      "bytes": 1567929,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R53",
+      "table": "splits.csv",
+      "sha256": "1926b36f34afc9609c8e7a2687b65597af20dd741de76585b8230267ecbb3a35",
+      "bytes": 10907,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R53",
+      "table": "summary.csv",
+      "sha256": "eb9cca0713936f90f4637ac7b3d8718646a4a67837b1e1ef22ff6186922ead1c",
+      "bytes": 131,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R173",
+      "table": "R173_1200_Regime_Model_SeedMetrics.csv",
+      "sha256": "00b905af3cf92235ee3b93845f136680405a7fc04b885d4cc097693ffd30c006",
+      "bytes": 247190,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R173",
+      "table": "R173_FullAndPurged_TestRowPredictions_PRIVATE.csv",
+      "sha256": "f0455611d620481d235196e37141655c39e6ea73f334c60969ba2288d8619a9b",
+      "bytes": 3367605,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R173",
+      "table": "R173_MatchedTest_Exploratory_Summary.csv",
+      "sha256": "87dc65c92e5246286211ee45da0e6ffd020c27a3d048958c698077d3b4c90be5",
+      "bytes": 2410,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R173",
+      "table": "R173_PairedSeed_Contrasts.csv",
+      "sha256": "73de43888d4862f23c69f2bb2301154dbcadffc992a4409919ed4e72d4bb908b",
+      "bytes": 30689,
+      "byte_identical": true
+    },
+    {
+      "experiment": "O5",
+      "table": "O5_97Seed_Paired_Contrasts_PRIVATE.csv",
+      "sha256": "6b59bc5c8cceefa2ce1aa2e3c7e72a4f5db5aeaaef66bda568d5d7b337110f48",
+      "bytes": 102603,
+      "byte_identical": true
+    },
+    {
+      "experiment": "O5",
+      "table": "O5_FamilyMatched_All_Model_Fits_PRIVATE.csv",
+      "sha256": "654814c01452a2f41ce3bc7288ed34f13ef07f9a53a6d6309b365cdd33e2cf7c",
+      "bytes": 486349,
+      "byte_identical": true
+    },
+    {
+      "experiment": "O5",
+      "table": "O5_FamilyMatched_RowLevel_Errors_PRIVATE.csv",
+      "sha256": "4072fbb1bc8681348893ebee715779f600227240e1bcf4afe67e4f20e97053df",
+      "bytes": 6304589,
+      "byte_identical": true
+    },
+    {
+      "experiment": "O5",
+      "table": "O5_FamilyMatched_Summary.csv",
+      "sha256": "3fb3b1badd84ddad63d6b19e7bfc9ea5d140aceaa7fd9d9b4de47d3527daf79e",
+      "bytes": 1673,
+      "byte_identical": true
+    },
+    {
+      "experiment": "O5",
+      "table": "O5_MetadataOnly_FamilyMatching_Feasibility.csv",
+      "sha256": "dee632d183a02167795461d5b6e8539f9fee096f6e54903752cf8f5bc2448173",
+      "bytes": 2963,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R181",
+      "table": "stage_exact_control_fits_38seeds_PRIVATE.csv",
+      "sha256": "c59541fca392391c95f3b656d17b1f9a8efffa43350ed9b0fa4e89c24af4c5b0",
+      "bytes": 68076,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R181",
+      "table": "stage_exact_feasibility_100seeds_PRIVATE.csv",
+      "sha256": "be85de920d4bb3e90006a46b5f98d56109f98d9b39eb1acb6db42e4fa134ac2f",
+      "bytes": 2638,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R181",
+      "table": "stage_exact_seed_contrasts_PRIVATE.csv",
+      "sha256": "d2db918a79d58fa28bd081ec3699a51b0b5c957637d44f876458f1759f7a43ab",
+      "bytes": 14885,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R181",
+      "table": "stage_exact_summary.csv",
+      "sha256": "152d34df4a34b2e4905156a7792e51716277de3a95542b9e4468afd4acbc60b0",
+      "bytes": 1166,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R182",
+      "table": "control_summary_INTERNAL.csv",
+      "sha256": "9f295200ca49d9afea7332b1d11f0f564f29a97c4b1810f6ef60e71feda287c1",
+      "bytes": 5174,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R182",
+      "table": "date_and_similarity_controls_PRIVATE.csv",
+      "sha256": "6d51c4c613267d78440dcc237e068855a04d610984b82d12e36d08aaa60ce4c9",
+      "bytes": 152837,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R182",
+      "table": "date_conditioned_retrieval_PRIVATE.csv",
+      "sha256": "1f3fb42c85fb77c648c95a142e27af0622be0b03315c92f8cd63ee6414b1da23",
+      "bytes": 8786,
+      "byte_identical": true
+    },
+    {
+      "experiment": "R182",
+      "table": "feasibility_100_PRIVATE.csv",
+      "sha256": "ea03222b4b9ebf7f779355d023acd8872dcb88310d6d6d3a3a7624aa5da436d3",
+      "bytes": 2349,
+      "byte_identical": true
+    }
+  ],
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

@@ -1,0 +1,9 @@
+scope,context,EL,MAE_or_absolute_error
+case,known,False,0.10318300000000002
+case,known,True,0.2039629999999999
+case,withheld,False,0.274826
+case,withheld,True,0.19208500000000006
+aggregate,known,False,0.182945
+aggregate,known,True,0.236292
+aggregate,withheld,False,0.263517
+aggregate,withheld,True,0.239928

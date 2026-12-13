@@ -1,0 +1,104 @@
+{
+  "by_loss": {
+    "MAE": {
+      "feasible": 1046,
+      "infeasible": 354,
+      "offline_matches": 1046,
+      "online_pass": 1046
+    },
+    "MSE": {
+      "feasible": 1005,
+      "infeasible": 395,
+      "offline_matches": 1005,
+      "online_pass": 1005
+    }
+  },
+  "counts": {
+    "degenerate_box_cases": 534,
+    "feasible": 2051,
+    "infeasible": 749,
+    "initial_cover_checks": 2800,
+    "instances": 1400,
+    "loss_cases": 2800,
+    "offline_matches": 2051,
+    "online_pass": 2051,
+    "positive_optimum": 1458,
+    "ratio_two": 12,
+    "subset_checks": 193480,
+    "tie_cases": 1490,
+    "zero_cost_cases": 1142,
+    "zero_optimum": 593
+  },
+  "max_online_to_offline_ratio": 2.0,
+  "ratio_two_examples": {
+    "MAE": {
+      "L": [
+        7,
+        4
+      ],
+      "U": [
+        9,
+        11
+      ],
+      "c": [
+        13,
+        13
+      ],
+      "offline": 13,
+      "offline_set": [
+        1
+      ],
+      "online": 26,
+      "online_set": [
+        0,
+        1
+      ],
+      "y": [
+        8,
+        8
+      ],
+      "z": [
+        1,
+        6
+      ]
+    },
+    "MSE": {
+      "L": [
+        1,
+        -2,
+        -3
+      ],
+      "U": [
+        4,
+        0,
+        1
+      ],
+      "c": [
+        0,
+        8,
+        8
+      ],
+      "offline": 8,
+      "offline_set": [
+        2
+      ],
+      "online": 16,
+      "online_set": [
+        1,
+        2
+      ],
+      "y": [
+        1,
+        0,
+        0
+      ],
+      "z": [
+        1,
+        -4,
+        -1
+      ]
+    }
+  },
+  "seed": 20261210,
+  "status": "PASS_CONDITIONAL_SYNTHETIC_ONLY"
+}

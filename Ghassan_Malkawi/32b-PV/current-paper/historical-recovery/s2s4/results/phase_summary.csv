@@ -1,0 +1,9 @@
+model,target,anchor,mae
+EL,image,image,1.3089232501811623
+EL,image,source,1.3235832990437146
+EL,source,image,1.3119379531727524
+EL,source,source,1.3242596217569345
+poly,image,image,1.2134085770070662
+poly,image,source,1.2244513741636385
+poly,source,image,1.212021918204807
+poly,source,source,1.2221199789134576

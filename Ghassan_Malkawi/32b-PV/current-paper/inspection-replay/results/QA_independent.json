@@ -1,0 +1,86 @@
+{
+  "scope": "independent verification of completed ledgers and exhaustive exact-box arithmetic; not an independent physical trial",
+  "counts": {
+    "batch_results": 18432,
+    "fixed_results": 6144,
+    "matched_count_results": 52224,
+    "uniform_scenarios": 1680,
+    "outer_predictions": 2728,
+    "calibration": 256,
+    "query_events": 1701,
+    "query_trajectories": 1829,
+    "parent_parity": 64
+  },
+  "physical_prediction_parity_rows": 2728,
+  "max_prediction_difference_W": 1.293187779083382e-12,
+  "independent_observed_regret_checks": 78629,
+  "max_observed_regret_difference_W_slot": 7.105427357601002e-15,
+  "budget_assertions": 18432,
+  "covered_certificate_checks": 53553,
+  "primary_summary_parity": [
+    {
+      "protocol": "make_grouped",
+      "mode": "high",
+      "MAE_difference_W": 1.0125233984581428e-13,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "make_grouped",
+      "mode": "low",
+      "MAE_difference_W": -8.526512829121202e-14,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "make_grouped",
+      "mode": "metadata",
+      "MAE_difference_W": 2.6645352591003757e-15,
+      "regret_difference_W_slot": -8.881784197001252e-16
+    },
+    {
+      "protocol": "make_grouped",
+      "mode": "pair",
+      "MAE_difference_W": 0.0,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "module_grouped",
+      "mode": "high",
+      "MAE_difference_W": 1.3322676295501878e-15,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "module_grouped",
+      "mode": "low",
+      "MAE_difference_W": 0.0,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "module_grouped",
+      "mode": "metadata",
+      "MAE_difference_W": 0.0,
+      "regret_difference_W_slot": 0.0
+    },
+    {
+      "protocol": "module_grouped",
+      "mode": "pair",
+      "MAE_difference_W": 8.881784197001252e-16,
+      "regret_difference_W_slot": 0.0
+    }
+  ],
+  "math": {
+    "minimax_witness_checks": 5910,
+    "exhaustive_minimax_cases": 5910,
+    "vertex_enumeration_set_cases": 21066,
+    "uniform_radius_optimal_cases": 534
+  },
+  "input_sha256": {
+    "R224_parent_code.py": "ddf5408fda9ed6e92778f32b122854cb27aeefff59d5741860129cbe23468df6",
+    "R229_summary.csv": "49f377a78f23bb3b1ff3585a1cd20e7f5bd676a547d9dbe1cefcd8e82d4b6dd6",
+    "R230_ablation_predictions.csv": "189d08ed5016e8a6eb4d3704f0009901294999c6259eb441bd045f5d834c7135",
+    "R230_ablation_summary.csv": "6607552faf1e74e7dd93fbfa40fb24f0e5700f40253ef8b6d05612b39f3dd45a",
+    "sandia_features.npz": "0fed15eea4bb02bb6c82d022bfd26dd44357ce41756a5cc2c9b3b69c5821c688",
+    "sandia_frozen_predictions.csv": "c1e4770b34b34a3be3ee8ece8d1278f3c8dea6c84b48af5934b3163b6aa400d1",
+    "sandia_metadata.csv": "a19362254bc88fdc494a780b44c45aae0c92a0a76cb15d7ea1207fdceb1d242a",
+    "source_reference_ledger.csv": "a497887d1aff7fe101356ad81524c896ec3637e5efc9e9ca60a9c491663ba346"
+  }
+}

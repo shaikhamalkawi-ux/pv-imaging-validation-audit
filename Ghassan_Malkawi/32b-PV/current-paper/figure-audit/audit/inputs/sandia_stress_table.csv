@@ -1,0 +1,9 @@
+policy,R_module,I_module,valid_module,R_make,I_make,valid_make
+Reference-aware metadata,0.584,0,0/0,2.827,0,0/0
+All low EL,2.005,238,0/0,1.454,238,0/0
+All high EL,1.796,238,0/0,1.911,238,0/0
+All paired EL,2.253,476,0/0,1.582,476,0/0
+"Witness, low first",1.426,194,0/0,4.210,183,0/1
+"Width-gated, low first",0.904,45,0/0,2.935,5,0/1
+"Witness, high first",1.538,194,0/0,4.495,183,0/1
+"Width-gated, high first",0.589,23,0/0,2.935,5,0/1

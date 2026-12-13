@@ -1,0 +1,16 @@
+{
+  "corner_oracle_checks": 45504,
+  "distinct_forecast_assignment_checks": 17088,
+  "distinct_forecast_independent_cost_false_nonzero": 336,
+  "distinct_forecast_independent_cost_strict": 15110,
+  "empty_tolerance_sets": 110,
+  "empty_zero_sets": 644,
+  "interior_oracle_checks": 120528,
+  "pair_tolerance_checks": 3966,
+  "pair_tolerance_instances": 810,
+  "status": "PASS",
+  "unbounded_tolerance_sets": 360,
+  "unbounded_zero_sets": 216,
+  "zero_boundary_checks": 7624,
+  "zero_instances": 1620
+}

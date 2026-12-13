@@ -1,0 +1,37 @@
+{
+  "manifest": 41,
+  "verifier": {
+    "Mateo": {
+      "status": "PASS_SERIALIZED_RESULT_CHECK",
+      "image_rows": 855,
+      "feature_rows": 1710,
+      "prediction_rows": 30780,
+      "metric_rows": 36,
+      "pair_rows": 21240,
+      "scope": "no independent raw pixel reread or model refit in verifier"
+    },
+    "Polenghi": {
+      "status": "PASS_SERIALIZED_RESULT_CHECK",
+      "image_rows": 252,
+      "feature_rows": 504,
+      "prediction_rows": 1672,
+      "metric_rows": 22,
+      "pair_rows": 45504,
+      "scope": "no independent raw pixel reread or model refit in verifier"
+    }
+  },
+  "Mateo": {
+    "pair_rows_checked": 21240,
+    "pair_metrics_rows_checked": 8,
+    "pilot_reopened": 6,
+    "pilot_feature_rows": 12,
+    "max_feature_abs_diff": 5.551115123125783e-16
+  },
+  "Polenghi": {
+    "pair_rows_checked": 45504,
+    "pair_metrics_rows_checked": 32,
+    "pilot_reopened": 18,
+    "pilot_feature_rows": 36,
+    "max_feature_abs_diff": 8.326672684688674e-17
+  }
+}

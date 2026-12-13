@@ -1,0 +1,23 @@
+source,loss,excluded_variant,comparisons,common,separate
+ELPVPower,MAE,none,28,23,0
+ELPVPower,MAE,EL_calibrated,21,18,0
+ELPVPower,MAE,EL_cold,21,16,0
+ELPVPower,MAE,P+EL_calibrated,21,18,0
+ELPVPower,MAE,P+EL_cold,21,16,0
+ELPVPower,MAE,P_calibrated,21,18,0
+ELPVPower,MAE,P_cold,21,18,0
+ELPVPower,MAE,reference_IDW,21,17,0
+ELPVPower,MAE,reference_Linear,21,17,0
+ELPVPower,MSE,none,28,19,0
+ELPVPower,MSE,EL_calibrated,21,15,0
+ELPVPower,MSE,EL_cold,21,12,0
+ELPVPower,MSE,P+EL_calibrated,21,15,0
+ELPVPower,MSE,P+EL_cold,21,12,0
+ELPVPower,MSE,P_calibrated,21,15,0
+ELPVPower,MSE,P_cold,21,17,0
+ELPVPower,MSE,reference_IDW,21,14,0
+ELPVPower,MSE,reference_Linear,21,14,0
+UCF primary,MAE,none,84,83,80
+UCF primary,MSE,none,84,84,78
+UCF shifted,MAE,none,84,84,84
+UCF shifted,MSE,none,84,84,84

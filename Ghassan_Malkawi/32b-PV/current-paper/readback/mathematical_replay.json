@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checks": {
+    "pair_MAE_center_radius": 784,
+    "pair_MAE_overlap": 784,
+    "pair_MSE_center_radius": 784,
+    "pair_MSE_width_product": 784,
+    "random_tie_expected_loss": 784,
+    "shared_assignment_lower": 120,
+    "shared_assignment_upper": 120,
+    "adverse_vertex_exact": 3730,
+    "weak_separation": 3530,
+    "strict_separation": 3530,
+    "finite_threshold_minimax": 679,
+    "all_selected_zero": 200,
+    "swap_formula": 1184,
+    "precision_inverse": 1184,
+    "midpoint_minimax": 1184,
+    "own_endpoint_decomposition": 324,
+    "archived_assigned_MAE_readback": 324,
+    "group_weighted_own_MAE_readback": 12,
+    "cross_endpoint_sum_not_end_to_end": 1
+  },
+  "total_assertions": 20042,
+  "archived_pair_rows": 162,
+  "maximum_readback_error": 1.7763568394002505e-15,
+  "center_crop_ExtraTrees": {
+    "ordered_MAE_N": 3.2358435103923497,
+    "ordered_MAE_RC": 1.814611128290467,
+    "fixed_N_MAE_regret_N": 0.015926325183082093,
+    "fixed_N_MAE_regret_RC": 0.018791768442340786,
+    "own_assigned_MAE_N": 3.251769835575432,
+    "own_assigned_MAE_RC": 1.8883971147776264,
+    "invalid_cross_endpoint_sum": 1.8334028967328078
+  },
+  "scope": "finite exact arithmetic and archived scoring, not physical validation or new fitting"
+}

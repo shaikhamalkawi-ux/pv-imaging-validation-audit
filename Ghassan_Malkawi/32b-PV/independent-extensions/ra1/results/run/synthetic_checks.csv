@@ -1,0 +1,5 @@
+n,instances,assignment_loss_checks,vertex_assignment_loss_evaluations,interior_assignment_loss_evaluations,witness_checks,zero_criterion_checks,independent_cost_comparator_checks,independent_cost_strict,independent_cost_false_nonzero,exchange_checks,ordered_minimax_checks,partial_order_minimax_checks,midpoint_suboptimal_l1,midpoint_suboptimal_l2,order_uncertain_zero_l1_nonzero_l2
+2,216,864,3456,7776,864,864,864,444,376,408,408,432,2,0,24
+3,2160,25920,207360,699840,25920,25920,25920,18252,10584,36720,3720,4320,44,21,1008
+4,96,4608,73728,0,4608,4608,4608,4568,119,10272,46,192,16,19,105
+5,96,23040,737280,0,23040,23040,23040,22998,189,85800,16,192,20,27,177

@@ -1,0 +1,24 @@
+{
+  "checks": 198,
+  "pass": 198,
+  "fail": 0,
+  "by_section": {
+    "S7": {
+      "count": 19,
+      "sum": 19
+    },
+    "S9": {
+      "count": 136,
+      "sum": 136
+    },
+    "S9 module table": {
+      "count": 16,
+      "sum": 16
+    },
+    "main Table 5": {
+      "count": 27,
+      "sum": 27
+    }
+  },
+  "historical_S7_ELPVPower_seven_model_identity": "HOLD; not a unique match; omit either reference-only candidate yields same archived counts; all eight omissions retained."
+}

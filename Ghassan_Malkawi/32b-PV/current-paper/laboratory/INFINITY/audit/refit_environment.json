@@ -1,0 +1,8 @@
+{
+  "fits": 120,
+  "predictions": 372,
+  "original_sklearn": "1.6.1",
+  "refit_sklearn": "1.8.0",
+  "refit_numpy": "2.3.5",
+  "all_prediction_deltas_le_1e_10": false
+}

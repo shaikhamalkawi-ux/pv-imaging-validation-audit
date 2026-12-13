@@ -1,0 +1,15 @@
+{
+  "adaptive_certificate_checks": 729,
+  "adaptive_equals_optimum": 320,
+  "adaptive_ratio_checks": 729,
+  "adaptive_ratio_two": 189,
+  "direct_scenario_evaluations": 1416528,
+  "feasible_cases": 729,
+  "infeasible_cases": 279,
+  "instances": 504,
+  "loss_cases": 1008,
+  "max_adaptive_queries": 8,
+  "subset_checks": 73152,
+  "unit_optimum_checks": 729,
+  "weighted_optimum_checks": 729
+}

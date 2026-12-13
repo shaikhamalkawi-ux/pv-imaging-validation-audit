@@ -1,0 +1,13 @@
+{
+  "inner_residuals": 4743,
+  "outer_pair_appearances": 527,
+  "covered": 515,
+  "safe_views": 333,
+  "safe_view_order_discrepancies": 0,
+  "noncoverage_modules": 1,
+  "pruned_first_view_choice_configurations": 3502,
+  "zero_radius": 64,
+  "unpruned_query_all_accesses": 1087.5,
+  "envelope_fits": 90,
+  "scope": "Independent reconstruction from R238 S4; access policies retrospective; min/max residual envelope not calibrated guarantee."
+}

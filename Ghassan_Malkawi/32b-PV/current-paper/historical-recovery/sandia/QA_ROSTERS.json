@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "n_roster_records": 4366,
+  "n_primary_model_fits": 8732,
+  "seeds": 100,
+  "source_records": 461,
+  "module_ids": 337,
+  "checks": {
+    "R53": {
+      "rosters": 200,
+      "membership_sha_checks": 200
+    },
+    "R173": {
+      "rosters": 1200,
+      "membership_sha_checks": 1200,
+      "fit_table_rows": 2400
+    },
+    "O5": {
+      "rosters": 2170,
+      "membership_sha_checks": 2170,
+      "fit_table_rows": 4340
+    },
+    "R181": {
+      "rosters": 380,
+      "membership_sha_checks": 380,
+      "fit_table_rows": 760
+    },
+    "R182": {
+      "rosters": 416,
+      "membership_sha_checks": 416,
+      "fit_table_rows": 832
+    }
+  },
+  "same_test_memberships": true,
+  "purge_exact_module_exclusion": true,
+  "control_equal_removed_counts": true,
+  "stratum_frequency_checks": true,
+  "o5_membership_method": "Recomputed from unmodified selection AST; full model replay was separately executed and byte matched; fit-trace attempt timed out. Other rosters traced during original-script replays."
+}

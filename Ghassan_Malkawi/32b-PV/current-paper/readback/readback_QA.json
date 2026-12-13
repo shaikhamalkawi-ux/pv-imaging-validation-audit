@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "checks": 1712,
+  "max_discrepancy": 1.4210854715202004e-14,
+  "infinity_pair_rows": 162,
+  "infinity_group_rows": 66,
+  "sandia_scored_module_model_rows": 1904,
+  "sandia_batches": 64,
+  "sandia": [
+    {
+      "protocol": "make_grouped",
+      "model": "fusion_high",
+      "modules": 238,
+      "slots": 52,
+      "MAE_W": 11.361496883977004,
+      "regret_W_slot": 1.9107865593101925
+    },
+    {
+      "protocol": "make_grouped",
+      "model": "fusion_low",
+      "modules": 238,
+      "slots": 52,
+      "MAE_W": 8.94498629403513,
+      "regret_W_slot": 1.4544510738153835
+    },
+    {
+      "protocol": "make_grouped",
+      "model": "fusion_pair",
+      "modules": 238,
+      "slots": 52,
+      "MAE_W": 9.40326517910553,
+      "regret_W_slot": 1.581794943046153
+    },
+    {
+      "protocol": "make_grouped",
+      "model": "metadata",
+      "modules": 238,
+      "slots": 52,
+      "MAE_W": 4.805887854489402,
+      "regret_W_slot": 2.8270120980421174
+    },
+    {
+      "protocol": "module_grouped",
+      "model": "fusion_high",
+      "modules": 238,
+      "slots": 50,
+      "MAE_W": 2.3281503222012128,
+      "regret_W_slot": 1.7959252063312012
+    },
+    {
+      "protocol": "module_grouped",
+      "model": "fusion_low",
+      "modules": 238,
+      "slots": 50,
+      "MAE_W": 2.3352999456510877,
+      "regret_W_slot": 2.005457165416602
+    },
+    {
+      "protocol": "module_grouped",
+      "model": "fusion_pair",
+      "modules": 238,
+      "slots": 50,
+      "MAE_W": 2.4487070740628227,
+      "regret_W_slot": 2.253224221416603
+    },
+    {
+      "protocol": "module_grouped",
+      "model": "metadata",
+      "modules": 238,
+      "slots": 50,
+      "MAE_W": 2.154637393555247,
+      "regret_W_slot": 0.583804191607004
+    }
+  ],
+  "center_crop": {
+    "representation": "center80_raw",
+    "model": "ExtraTrees",
+    "ordered_MAE_N": 3.2358435103923497,
+    "own_assigned_MAE_N": 3.251769835575432,
+    "fixed_N_MAE_regret_N": 0.015926325183082103,
+    "ordered_MSE_N": 15.674432959792119,
+    "own_assigned_MSE_N": 15.837917018192451,
+    "fixed_N_MSE_regret_N": 0.1634840584003311,
+    "ordered_MAE_RC": 1.814611128290467,
+    "own_assigned_MAE_RC": 1.8883971147776264,
+    "fixed_N_MAE_regret_RC": 0.018791768442340814,
+    "ordered_MSE_RC": 5.810269827133144,
+    "own_assigned_MSE_RC": 6.188728319667837,
+    "fixed_N_MSE_regret_RC": 0.13910511953250698
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "shape": [
+    719,
+    44
+  ],
+  "dtype": "float32",
+  "coordinates": 31636,
+  "nonzero_difference": 0,
+  "images_exact": 719,
+  "max_abs_difference": 0.0,
+  "fresh_npy_sha256": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+  "historical_npy_sha256": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+  "raw_metadata_sha256": "69d0ad11f6a0667d85dfef622a1f3ac67a7d6da908131d09c505ca5fcaccfa90"
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "metadata_fits": 1067,
+  "metadata_error_rows": 98164,
+  "max_archived_fit_error_pp": 2.220446049250313e-16,
+  "checks": {
+    "old_O6_witness_max_difference": 1.7763568394002505e-15,
+    "EL_image_independent_aggregation_max_difference": 1.7763568394002505e-15,
+    "EL_image_omission_min_max": [
+      0.10726600363724678,
+      0.11455701192696868
+    ],
+    "nonID_metadata_independent_aggregation_max_difference": 8.881784197001252e-16,
+    "nonID_metadata_omission_min_max": [
+      -0.006339939111733935,
+      -0.003976523485728121
+    ]
+  },
+  "summary": [
+    {
+      "model": "EL_image",
+      "scope": "all",
+      "n_seeds": 97,
+      "mean_pp": 0.11249311590272924,
+      "mean_W": 0.33866130236033637,
+      "positive_seeds": 96,
+      "negative_seeds": 1,
+      "zero_seeds": 0
+    },
+    {
+      "model": "EL_image",
+      "scope": "seen",
+      "n_seeds": 97,
+      "mean_pp": 0.24881188454554307,
+      "mean_W": 0.7471079302418357,
+      "positive_seeds": 97,
+      "negative_seeds": 0,
+      "zero_seeds": 0
+    },
+    {
+      "model": "EL_image",
+      "scope": "unseen",
+      "n_seeds": 97,
+      "mean_pp": 0.003418319928475326,
+      "mean_W": 0.011538954065259344,
+      "positive_seeds": 51,
+      "negative_seeds": 46,
+      "zero_seeds": 0
+    },
+    {
+      "model": "nonID_metadata",
+      "scope": "all",
+      "n_seeds": 97,
+      "mean_pp": -0.00471945860671488,
+      "mean_W": -0.015308432994416664,
+      "positive_seeds": 37,
+      "negative_seeds": 60,
+      "zero_seeds": 0
+    },
+    {
+      "model": "nonID_metadata",
+      "scope": "seen",
+      "n_seeds": 97,
+      "mean_pp": 0.004720607080762242,
+      "mean_W": 0.018401584677719466,
+      "positive_seeds": 58,
+      "negative_seeds": 39,
+      "zero_seeds": 0
+    },
+    {
+      "model": "nonID_metadata",
+      "scope": "unseen",
+      "n_seeds": 97,
+      "mean_pp": -0.012714144923201524,
+      "mean_W": -0.04368818996545077,
+      "positive_seeds": 12,
+      "negative_seeds": 85,
+      "zero_seeds": 0
+    }
+  ],
+  "scope": "Retrospective same 97 dependent source splits; no causal or external validation claim."
+}

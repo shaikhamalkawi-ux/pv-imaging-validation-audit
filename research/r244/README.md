@@ -2,6 +2,8 @@
 
 **Manuscript:** When does electroluminescence add electrical information? Separating power magnitude and observation assignment in photovoltaic modules.
 
+**Latest paper-aligned public source and evidence:** [Ghassan_Malkawi / 32b-PV](../../Ghassan_Malkawi/32b-PV/) (P18-EP1 editorial baseline; original R244 calculator retained).
+
 ## Interactive applications
 
 - [Electrical information calculator](https://shaikhamalkawi-ux.github.io/pv-imaging-validation-audit/) — paired loss, assignment sensitivity and tolerance planning. Preserved version v0.3, source commit [653dcd2dc862](https://github.com/shaikhamalkawi-ux/pv-imaging-validation-audit/commit/653dcd2dc862ecae838c69c7297d93b2e899e1e5).

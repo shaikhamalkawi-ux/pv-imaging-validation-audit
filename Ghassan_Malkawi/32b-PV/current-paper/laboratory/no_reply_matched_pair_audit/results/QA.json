@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source_sha256": "479dc7c866e3bb8452be990ff419b8cabf61efefa0f22d7779a8c3f0ff10afbb",
+  "pair_configuration_rows": 162,
+  "group_configuration_rows": 66,
+  "configurations": 6,
+  "direct_regret_and_archived_ledger_checks": 324,
+  "independent_pairs": false,
+  "new_fits": 0,
+  "polenghi_input_used": false
+}

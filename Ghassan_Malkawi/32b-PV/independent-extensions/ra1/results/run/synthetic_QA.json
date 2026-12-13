@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "assignment_loss_checks": 54432,
+    "exchange_checks": 133200,
+    "independent_cost_comparator_checks": 54432,
+    "independent_cost_false_nonzero": 11268,
+    "independent_cost_strict": 46262,
+    "instances": 2568,
+    "interior_assignment_loss_evaluations": 707616,
+    "midpoint_suboptimal_l1": 82,
+    "midpoint_suboptimal_l2": 67,
+    "order_uncertain_zero_l1_nonzero_l2": 1314,
+    "ordered_minimax_checks": 4190,
+    "partial_order_minimax_checks": 5136,
+    "vertex_assignment_loss_evaluations": 1021824,
+    "witness_checks": 54432,
+    "zero_criterion_checks": 54432
+  },
+  "large_fixed_assignment_checks": 8,
+  "seed": 20261208,
+  "status": "PASS"
+}

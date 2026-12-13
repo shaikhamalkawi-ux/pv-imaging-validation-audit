@@ -1,0 +1,152 @@
+{
+  "source_hashes": {
+    "data.csv": "69d0ad11f6a0667d85dfef622a1f3ac67a7d6da908131d09c505ca5fcaccfa90",
+    "R185_PRIVATE_EL_features_719x44.npy.bin": "48693eca9a4565876cce982a421b7c716381e7a89dcfb32be2100e917ff41347",
+    "R186_PRIVATE_pressure_heldout_rosters.json": "ee1a41cc3de31f1393f2bf451e95a23a8c3539c50da55f03cc9414546c1f6f54"
+  },
+  "modules": 10,
+  "rosters": 100,
+  "all_pairs": 232,
+  "test_pair_appearances": 527,
+  "distinct_test_pairs": 210,
+  "source_proxy_choices": [
+    [
+      "T1|0",
+      1,
+      -1,
+      25,
+      25
+    ],
+    [
+      "T1|1",
+      1,
+      -1,
+      25,
+      25
+    ],
+    [
+      "T1|2",
+      1,
+      -1,
+      24,
+      24
+    ],
+    [
+      "T1|3",
+      1,
+      -1,
+      24,
+      24
+    ],
+    [
+      "T1|4",
+      11,
+      1,
+      19,
+      25
+    ],
+    [
+      "T1|5",
+      1,
+      -1,
+      25,
+      25
+    ],
+    [
+      "T1|6",
+      12,
+      -1,
+      17,
+      19
+    ],
+    [
+      "T1|7",
+      1,
+      -1,
+      24,
+      25
+    ],
+    [
+      "T1|8",
+      1,
+      -1,
+      25,
+      25
+    ],
+    [
+      "T1|9",
+      1,
+      -1,
+      14,
+      15
+    ]
+  ],
+  "electrical_order_feature_choices": {
+    "T1|0": [
+      1,
+      -1
+    ],
+    "T1|1": [
+      1,
+      -1
+    ],
+    "T1|2": [
+      1,
+      -1
+    ],
+    "T1|3": [
+      1,
+      -1
+    ],
+    "T1|4": [
+      1,
+      -1
+    ],
+    "T1|5": [
+      1,
+      -1
+    ],
+    "T1|6": [
+      1,
+      -1
+    ],
+    "T1|7": [
+      1,
+      -1
+    ],
+    "T1|8": [
+      1,
+      -1
+    ],
+    "T1|9": [
+      1,
+      -1
+    ]
+  },
+  "test_proxy_swaps": 22,
+  "low_reference_proxy_swaps": 28,
+  "max_normal_equation_diff": 2.0463630789890885e-12,
+  "normal_equation_model_checks": 110,
+  "swap_cells": 2400,
+  "enumerated_candidates": 112032,
+  "max_swap_enumeration_difference": 0.0,
+  "max_anchor_mean_invariance_difference": 1.4210854715202004e-14,
+  "max_overlap_identity_difference": 0.0,
+  "max_squared_identity_difference": 3.410605131648481e-13,
+  "el_correct": 476,
+  "el_wrong_positive_overlap": 21,
+  "positive_overlap": 389,
+  "el_wrong_positive_squared": 38,
+  "zero_radius": 64,
+  "zero_radius_distinct": 31,
+  "zero_radius_rosters": 2,
+  "assignment_roster_mean": {
+    "oracle_mae": 1.0627577075779222,
+    "el_mae": 1.0729050746570297,
+    "source_mae": 1.0729050746570297,
+    "mid_mae": 2.7244447309171522,
+    "oracle_mse": 2.63825893084592,
+    "el_mse": 2.6621423665620956,
+    "source_mse": 2.6621405536218994
+  }
+}

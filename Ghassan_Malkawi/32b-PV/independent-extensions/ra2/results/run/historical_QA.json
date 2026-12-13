@@ -1,0 +1,9 @@
+{
+  "RA1_zero_query_count_matches": 18,
+  "appearances": 527,
+  "dependent_rosters": 100,
+  "direct_pair_checks": 28458,
+  "distinct_pairs": 210,
+  "modules": 10,
+  "scope": "Stipulated measured-center boxes; ideal exact scalar queries, not actual EL or independent observations."
+}

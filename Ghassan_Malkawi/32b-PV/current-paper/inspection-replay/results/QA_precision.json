@@ -1,0 +1,5 @@
+{
+  "exhaustive_swap_bound_checks": 27965,
+  "empirical_precision_rows": 400,
+  "scope": "post-protocol algebraic diagnostic; input requirements only, not proven measurement or prediction error bounds"
+}
