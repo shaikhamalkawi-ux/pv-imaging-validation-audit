@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "configurations": 14,
+  "loss_configurations": 28,
+  "dependent_pair_configuration_occurrences": 16470,
+  "old_fixed_N_readback_checks": 56,
+  "synthetic_identity_envelope_checks": 500,
+  "grid_direct_scoring_points_per_loss": 41,
+  "scope": "Analytic breakpoint extrema evaluated in floating point. Retrospective endpoint homotopy; no new fits, source data, uncertainty or deployment guarantee.",
+  "status_meaning": "Archived private replay record, not a public empirical rerun."
+}

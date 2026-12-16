@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "configurations": 18,
+  "component_path_cases": 2068,
+  "exact_cells": 8136,
+  "archived_point_boolean_readbacks": 31020,
+  "synthetic_exact_brute_force_checks": 16940,
+  "scope": "Exact rational arithmetic on archived serialized decimal forecasts; finite path realizability, not physical or statistical guarantee; no refits.",
+  "status_meaning": "Archived private replay record, not a public empirical rerun."
+}

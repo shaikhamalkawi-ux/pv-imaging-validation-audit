@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "configurations": 18,
+  "loss_path_configurations": 72,
+  "checks": {
+    "weight_sum": 18,
+    "direct_edge_scores": 79344522,
+    "direct_group_scores": 673840,
+    "parent_endpoint_readbacks": 224,
+    "parent_extrema_readbacks": 56,
+    "same_centers": 21656646,
+    "inclusion_checks": 21656646,
+    "original_fixed_N_metrics": 56,
+    "mask_support_rows": 6840
+  },
+  "maximum_absolute_differences": {
+    "weight_sum": 1.1102230246251565e-16,
+    "direct_edge_scores": 6.2394747146754526e-09,
+    "direct_group_scores": 1.1641532182693481e-10,
+    "parent_endpoint_readbacks": 2.3646862246096134e-11,
+    "parent_extrema_readbacks": 2.3646862246096134e-11,
+    "same_centers": 9.094947017729282e-13,
+    "original_fixed_N_metrics": 1.1368683772161603e-13
+  },
+  "scope": "Finite archived forecast contrasts, analytic breakpoints in floating point; graph checks exact serialized decimals only at lambda 0,1/2,1. No refit/physical validation.",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "status_meaning": "Archived private replay record, not a public empirical rerun."
+}

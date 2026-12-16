@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "synthetic_graphs": 121,
+  "exact_set_parity_checks": 1694,
+  "invalid_input_and_reset": "PASS",
+  "browser": "local Chromium",
+  "scope": "Synthetic browser tests only; not a deployed Pages browser check."
+}

@@ -1,0 +1,25 @@
+{'status': 'PASS', 'cases': 360, 'checks': {'mandatory_example': 5, 'fold_identity': 1, 'graph_enumerations': 7776, 'fair_tie_marginals': 5184, 'direct_exact_pair': 69400, 'direct_exact_sum': 22216, 'affine_segment': 15582, 'exact_extrema': 15582, 'center_identity': 3240, 'inclusion': 3240, 'equality_condition': 3240}, 'scope': 'Exact rational synthetic checks, not empirical validation.'}
+{
+  "status": "PASS",
+  "R257_synthetic_cases": 500,
+  "R258": {
+    "status": "PASS",
+    "cases": 360,
+    "checks": {
+      "mandatory_example": 5,
+      "fold_identity": 1,
+      "graph_enumerations": 7776,
+      "fair_tie_marginals": 5184,
+      "direct_exact_pair": 69400,
+      "direct_exact_sum": 22216,
+      "affine_segment": 15582,
+      "exact_extrema": 15582,
+      "center_identity": 3240,
+      "inclusion": 3240,
+      "equality_condition": 3240
+    },
+    "scope": "Exact rational synthetic checks, not empirical validation."
+  },
+  "R259_synthetic_flags": 16940,
+  "scope": "Synthetic mathematics only; no empirical input or model refit."
+}

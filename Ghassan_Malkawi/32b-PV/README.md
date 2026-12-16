@@ -2,7 +2,7 @@
 
 **Electroluminescence for photovoltaic inspection: separating power estimation, observation assignment and module selection**
 
-Current paper companion: scientific baseline **R256-P18**, editorial baseline **P18-EP1 (File 5)**. This is a public code and aggregate-evidence update, 13 December 2026, not a publication of the author-review manuscript or an accepted article. Project identifier in this URL: `Ghassan_Malkawi`. The final coauthor list, citation metadata, formal software license and journal submission remain author-controlled.
+Original public paper companion: scientific baseline **R256-P18**, editorial baseline **P18-EP1 (File 5)**. This is a public code and aggregate-evidence update, 13 December 2026, not a publication of the author-review manuscript or an accepted article. Project identifier in this URL: `Ghassan_Malkawi`. The final coauthor list, citation metadata, formal software license and journal submission remain author-controlled.
 
 ## Current paper: three linked contributions
 
@@ -40,3 +40,7 @@ The tools accept user-supplied or synthetic inputs; they are not image-to-power 
 ## Reproduce and reuse
 
 See [RUN.md](RUN.md), [DATA_AND_SCOPE.md](DATA_AND_SCOPE.md), [source provenance](SOURCE_PROVENANCE.json), and [SHA256SUMS.txt](SHA256SUMS.txt). The source-only empirical scripts retain their original private-input requirements; do not interpret a missing controlled archive as a successful public end-to-end replay. No raw imagery, raw IV curves, private individual ledgers, unrestricted unpublished manuscripts, private author records, or blanket reuse licenses are published in this update. All underlying source licenses and attribution requirements remain.
+
+## R257–R259: versioned extension companion
+
+The [public R257–R259 research companion](r257-r259/) contains original analysis source, selected aggregate outputs, synthetic verification, a source/rights register, and a small-graph full-path realizability calculator. The empirical inputs remain author-controlled; no full public empirical reproduction is asserted. See the [run instructions](r257-r259/RUN.md) and [data and scope register](r257-r259/DATA_AND_SCOPE.md).

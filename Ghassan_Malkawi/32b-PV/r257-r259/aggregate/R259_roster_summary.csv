@@ -1,0 +1,253 @@
+source,representation,model,context,path,rule,components,measure,any_interior,all_path,max_failed,min_failed
+INFINITY,full_raw,ExtraTrees,standard,P,free,11,0.0,False,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,P,N,11,0.0,False,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,P,N_fair,11,0.0,False,False,6,0
+INFINITY,full_raw,ExtraTrees,standard,P,E,11,0.0,False,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,P,E_fair,11,0.0,False,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,P,both,11,0.0,False,False,5,5
+INFINITY,full_raw,ExtraTrees,standard,P,both_fair,11,0.0,False,False,6,5
+INFINITY,full_raw,ExtraTrees,standard,O,free,11,1.0,True,True,0,0
+INFINITY,full_raw,ExtraTrees,standard,O,N,11,0.0008853308787806,True,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,O,N_fair,11,0.0,False,False,6,0
+INFINITY,full_raw,ExtraTrees,standard,O,E,11,0.5852944063682406,True,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,O,E_fair,11,0.5852944063682406,True,False,5,0
+INFINITY,full_raw,ExtraTrees,standard,O,both,11,0.0,False,False,5,4
+INFINITY,full_raw,ExtraTrees,standard,O,both_fair,11,0.0,False,False,6,5
+INFINITY,full_raw,Ridge_10,standard,P,free,11,0.0,False,False,6,0
+INFINITY,full_raw,Ridge_10,standard,P,N,11,0.0,False,False,6,0
+INFINITY,full_raw,Ridge_10,standard,P,N_fair,11,0.0,False,False,6,0
+INFINITY,full_raw,Ridge_10,standard,P,E,11,0.0,False,False,6,0
+INFINITY,full_raw,Ridge_10,standard,P,E_fair,11,0.0,False,False,6,0
+INFINITY,full_raw,Ridge_10,standard,P,both,11,0.0,False,False,6,6
+INFINITY,full_raw,Ridge_10,standard,P,both_fair,11,0.0,False,False,6,6
+INFINITY,full_raw,Ridge_10,standard,O,free,11,1.0,True,True,0,0
+INFINITY,full_raw,Ridge_10,standard,O,N,11,0.0362003090620582,True,False,6,0
+INFINITY,full_raw,Ridge_10,standard,O,N_fair,11,0.0362003090620582,True,False,6,0
+INFINITY,full_raw,Ridge_10,standard,O,E,11,0.3496108545540146,True,False,6,0
+INFINITY,full_raw,Ridge_10,standard,O,E_fair,11,0.3496108545540146,True,False,6,0
+INFINITY,full_raw,Ridge_10,standard,O,both,11,0.0,False,False,6,5
+INFINITY,full_raw,Ridge_10,standard,O,both_fair,11,0.0,False,False,6,5
+INFINITY,center80_raw,ExtraTrees,standard,P,free,11,0.0,False,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,P,N,11,0.0,False,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,P,N_fair,11,0.0,False,False,8,0
+INFINITY,center80_raw,ExtraTrees,standard,P,E,11,0.0,False,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,P,E_fair,11,0.0,False,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,P,both,11,0.0,False,False,7,7
+INFINITY,center80_raw,ExtraTrees,standard,P,both_fair,11,0.0,False,False,8,7
+INFINITY,center80_raw,ExtraTrees,standard,O,free,11,1.0,True,True,0,0
+INFINITY,center80_raw,ExtraTrees,standard,O,N,11,0.0010546958814335,True,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,O,N_fair,11,0.0,False,False,8,0
+INFINITY,center80_raw,ExtraTrees,standard,O,E,11,0.2898714452768963,True,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,O,E_fair,11,0.2898714452768963,True,False,7,0
+INFINITY,center80_raw,ExtraTrees,standard,O,both,11,0.0,False,False,7,6
+INFINITY,center80_raw,ExtraTrees,standard,O,both_fair,11,0.0,False,False,8,7
+INFINITY,center80_raw,Ridge_10,standard,P,free,11,0.0,False,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,P,N,11,0.0,False,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,P,N_fair,11,0.0,False,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,P,E,11,0.0,False,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,P,E_fair,11,0.0,False,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,P,both,11,0.0,False,False,5,5
+INFINITY,center80_raw,Ridge_10,standard,P,both_fair,11,0.0,False,False,5,5
+INFINITY,center80_raw,Ridge_10,standard,O,free,11,1.0,True,True,0,0
+INFINITY,center80_raw,Ridge_10,standard,O,N,11,0.1318865476865155,True,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,O,N_fair,11,0.1318865476865155,True,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,O,E,11,0.2568169415586706,True,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,O,E_fair,11,0.2568169415586706,True,False,5,0
+INFINITY,center80_raw,Ridge_10,standard,O,both,11,0.0,False,False,5,4
+INFINITY,center80_raw,Ridge_10,standard,O,both_fair,11,0.0,False,False,5,4
+INFINITY,full_normalized,ExtraTrees,standard,P,free,11,0.0,False,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,P,N,11,0.0,False,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,P,N_fair,11,0.0,False,False,6,0
+INFINITY,full_normalized,ExtraTrees,standard,P,E,11,0.0,False,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,P,E_fair,11,0.0,False,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,P,both,11,0.0,False,False,5,5
+INFINITY,full_normalized,ExtraTrees,standard,P,both_fair,11,0.0,False,False,6,5
+INFINITY,full_normalized,ExtraTrees,standard,O,free,11,1.0,True,True,0,0
+INFINITY,full_normalized,ExtraTrees,standard,O,N,11,0.0031979150156064,True,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,O,N_fair,11,0.0,False,False,6,0
+INFINITY,full_normalized,ExtraTrees,standard,O,E,11,0.8154861670520269,True,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,O,E_fair,11,0.8154861670520269,True,False,5,0
+INFINITY,full_normalized,ExtraTrees,standard,O,both,11,0.0,False,False,5,4
+INFINITY,full_normalized,ExtraTrees,standard,O,both_fair,11,0.0,False,False,6,5
+INFINITY,full_normalized,Ridge_10,standard,P,free,11,0.0,False,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,P,N,11,0.0,False,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,P,N_fair,11,0.0,False,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,P,E,11,0.0,False,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,P,E_fair,11,0.0,False,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,P,both,11,0.0,False,False,7,7
+INFINITY,full_normalized,Ridge_10,standard,P,both_fair,11,0.0,False,False,7,7
+INFINITY,full_normalized,Ridge_10,standard,O,free,11,1.0,True,True,0,0
+INFINITY,full_normalized,Ridge_10,standard,O,N,11,0.0178558326015683,True,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,O,N_fair,11,0.0178558326015683,True,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,O,E,11,0.1070785305128431,True,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,O,E_fair,11,0.1070785305128431,True,False,7,0
+INFINITY,full_normalized,Ridge_10,standard,O,both,11,0.0,False,False,7,6
+INFINITY,full_normalized,Ridge_10,standard,O,both_fair,11,0.0,False,False,7,6
+Mateo,full,ExtraTrees,mask known,P,free,120,0.0,False,False,89,0
+Mateo,full,ExtraTrees,mask known,P,N,120,0.0,False,False,89,0
+Mateo,full,ExtraTrees,mask known,P,N_fair,120,0.0,False,False,89,0
+Mateo,full,ExtraTrees,mask known,P,E,120,0.0,False,False,89,0
+Mateo,full,ExtraTrees,mask known,P,E_fair,120,0.0,False,False,89,0
+Mateo,full,ExtraTrees,mask known,P,both,120,0.0,False,False,89,89
+Mateo,full,ExtraTrees,mask known,P,both_fair,120,0.0,False,False,89,89
+Mateo,full,ExtraTrees,mask known,O,free,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask known,O,N,120,0.0032470630301017,True,False,89,0
+Mateo,full,ExtraTrees,mask known,O,N_fair,120,0.0032470630301017,True,False,89,0
+Mateo,full,ExtraTrees,mask known,O,E,120,0.0009594225773887,True,False,89,0
+Mateo,full,ExtraTrees,mask known,O,E_fair,120,0.0009594225773887,True,False,89,0
+Mateo,full,ExtraTrees,mask known,O,both,120,0.0,False,False,89,88
+Mateo,full,ExtraTrees,mask known,O,both_fair,120,0.0,False,False,89,88
+Mateo,full,Ridge_10,mask known,P,free,120,0.0,False,False,112,0
+Mateo,full,Ridge_10,mask known,P,N,120,0.0,False,False,112,0
+Mateo,full,Ridge_10,mask known,P,N_fair,120,0.0,False,False,112,0
+Mateo,full,Ridge_10,mask known,P,E,120,0.0,False,False,112,0
+Mateo,full,Ridge_10,mask known,P,E_fair,120,0.0,False,False,112,0
+Mateo,full,Ridge_10,mask known,P,both,120,0.0,False,False,112,112
+Mateo,full,Ridge_10,mask known,P,both_fair,120,0.0,False,False,112,112
+Mateo,full,Ridge_10,mask known,O,free,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask known,O,N,120,0.0175818617701636,True,False,112,0
+Mateo,full,Ridge_10,mask known,O,N_fair,120,0.0175818617701636,True,False,112,0
+Mateo,full,Ridge_10,mask known,O,E,120,0.0054242030028624,True,False,112,0
+Mateo,full,Ridge_10,mask known,O,E_fair,120,0.0054242030028624,True,False,112,0
+Mateo,full,Ridge_10,mask known,O,both,120,0.0,False,False,112,111
+Mateo,full,Ridge_10,mask known,O,both_fair,120,0.0,False,False,112,111
+Mateo,center80,ExtraTrees,mask known,P,free,120,0.0,False,False,91,0
+Mateo,center80,ExtraTrees,mask known,P,N,120,0.0,False,False,91,0
+Mateo,center80,ExtraTrees,mask known,P,N_fair,120,0.0,False,False,91,0
+Mateo,center80,ExtraTrees,mask known,P,E,120,0.0,False,False,91,0
+Mateo,center80,ExtraTrees,mask known,P,E_fair,120,0.0,False,False,91,0
+Mateo,center80,ExtraTrees,mask known,P,both,120,0.0,False,False,91,91
+Mateo,center80,ExtraTrees,mask known,P,both_fair,120,0.0,False,False,91,91
+Mateo,center80,ExtraTrees,mask known,O,free,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask known,O,N,120,0.0018127104812007,True,False,91,0
+Mateo,center80,ExtraTrees,mask known,O,N_fair,120,0.0018127104812007,True,False,91,0
+Mateo,center80,ExtraTrees,mask known,O,E,120,0.0021485597577294,True,False,91,0
+Mateo,center80,ExtraTrees,mask known,O,E_fair,120,0.0021485597577294,True,False,91,0
+Mateo,center80,ExtraTrees,mask known,O,both,120,0.0,False,False,91,90
+Mateo,center80,ExtraTrees,mask known,O,both_fair,120,0.0,False,False,91,90
+Mateo,center80,Ridge_10,mask known,P,free,120,0.0,False,False,104,0
+Mateo,center80,Ridge_10,mask known,P,N,120,0.0,False,False,104,0
+Mateo,center80,Ridge_10,mask known,P,N_fair,120,0.0,False,False,104,0
+Mateo,center80,Ridge_10,mask known,P,E,120,0.0,False,False,104,0
+Mateo,center80,Ridge_10,mask known,P,E_fair,120,0.0,False,False,104,0
+Mateo,center80,Ridge_10,mask known,P,both,120,0.0,False,False,104,104
+Mateo,center80,Ridge_10,mask known,P,both_fair,120,0.0,False,False,104,104
+Mateo,center80,Ridge_10,mask known,O,free,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask known,O,N,120,0.0247270675290966,True,False,104,0
+Mateo,center80,Ridge_10,mask known,O,N_fair,120,0.0247270675290966,True,False,104,0
+Mateo,center80,Ridge_10,mask known,O,E,120,0.0118655541702095,True,False,104,0
+Mateo,center80,Ridge_10,mask known,O,E_fair,120,0.0118655541702095,True,False,104,0
+Mateo,center80,Ridge_10,mask known,O,both,120,0.0,False,False,104,103
+Mateo,center80,Ridge_10,mask known,O,both_fair,120,0.0,False,False,104,103
+Polenghi,full,ExtraTrees,standard,P,free,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,P,N,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,P,N_fair,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,P,E,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,P,E_fair,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,P,both,2,0.0,False,False,2,2
+Polenghi,full,ExtraTrees,standard,P,both_fair,2,0.0,False,False,2,2
+Polenghi,full,ExtraTrees,standard,O,free,2,1.0,True,True,0,0
+Polenghi,full,ExtraTrees,standard,O,N,2,0.0081591823831081,True,False,2,0
+Polenghi,full,ExtraTrees,standard,O,N_fair,2,0.0,False,False,2,0
+Polenghi,full,ExtraTrees,standard,O,E,2,0.0007707746814706,True,False,2,0
+Polenghi,full,ExtraTrees,standard,O,E_fair,2,0.0007707746814706,True,False,2,0
+Polenghi,full,ExtraTrees,standard,O,both,2,0.0,False,False,2,2
+Polenghi,full,ExtraTrees,standard,O,both_fair,2,0.0,False,False,2,2
+Polenghi,full,Ridge_10,standard,P,free,2,0.0,False,False,2,0
+Polenghi,full,Ridge_10,standard,P,N,2,0.0,False,False,2,0
+Polenghi,full,Ridge_10,standard,P,N_fair,2,0.0,False,False,2,0
+Polenghi,full,Ridge_10,standard,P,E,2,0.0,False,False,2,0
+Polenghi,full,Ridge_10,standard,P,E_fair,2,0.0,False,False,2,0
+Polenghi,full,Ridge_10,standard,P,both,2,0.0,False,False,2,2
+Polenghi,full,Ridge_10,standard,P,both_fair,2,0.0,False,False,2,2
+Polenghi,full,Ridge_10,standard,O,free,2,1.0,True,True,0,0
+Polenghi,full,Ridge_10,standard,O,N,2,0.0016180041145723,True,False,2,0
+Polenghi,full,Ridge_10,standard,O,N_fair,2,0.0016180041145723,True,False,2,0
+Polenghi,full,Ridge_10,standard,O,E,2,0.0181227252682177,True,False,2,0
+Polenghi,full,Ridge_10,standard,O,E_fair,2,0.0181227252682177,True,False,2,0
+Polenghi,full,Ridge_10,standard,O,both,2,0.0,False,False,2,2
+Polenghi,full,Ridge_10,standard,O,both_fair,2,0.0,False,False,2,2
+Polenghi,center80,ExtraTrees,standard,P,free,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,P,N,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,P,N_fair,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,P,E,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,P,E_fair,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,P,both,2,0.0,False,False,2,2
+Polenghi,center80,ExtraTrees,standard,P,both_fair,2,0.0,False,False,2,2
+Polenghi,center80,ExtraTrees,standard,O,free,2,1.0,True,True,0,0
+Polenghi,center80,ExtraTrees,standard,O,N,2,0.0075474171660612,True,False,2,0
+Polenghi,center80,ExtraTrees,standard,O,N_fair,2,0.0,False,False,2,0
+Polenghi,center80,ExtraTrees,standard,O,E,2,0.0013692617208649,True,False,2,0
+Polenghi,center80,ExtraTrees,standard,O,E_fair,2,0.0013692617208649,True,False,2,0
+Polenghi,center80,ExtraTrees,standard,O,both,2,0.0,False,False,2,2
+Polenghi,center80,ExtraTrees,standard,O,both_fair,2,0.0,False,False,2,2
+Polenghi,center80,Ridge_10,standard,P,free,2,0.0,False,False,2,0
+Polenghi,center80,Ridge_10,standard,P,N,2,0.0,False,False,2,0
+Polenghi,center80,Ridge_10,standard,P,N_fair,2,0.0,False,False,2,0
+Polenghi,center80,Ridge_10,standard,P,E,2,0.0,False,False,2,0
+Polenghi,center80,Ridge_10,standard,P,E_fair,2,0.0,False,False,2,0
+Polenghi,center80,Ridge_10,standard,P,both,2,0.0,False,False,2,2
+Polenghi,center80,Ridge_10,standard,P,both_fair,2,0.0,False,False,2,2
+Polenghi,center80,Ridge_10,standard,O,free,2,1.0,True,True,0,0
+Polenghi,center80,Ridge_10,standard,O,N,2,0.0042767950890502,True,False,2,0
+Polenghi,center80,Ridge_10,standard,O,N_fair,2,0.0042767950890502,True,False,2,0
+Polenghi,center80,Ridge_10,standard,O,E,2,0.0049682439846895,True,False,2,0
+Polenghi,center80,Ridge_10,standard,O,E_fair,2,0.0049682439846895,True,False,2,0
+Polenghi,center80,Ridge_10,standard,O,both,2,0.0,False,False,2,2
+Polenghi,center80,Ridge_10,standard,O,both_fair,2,0.0,False,False,2,2
+Mateo,full,ExtraTrees,mask withheld,P,free,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,P,N,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,P,N_fair,120,0.0,False,False,120,0
+Mateo,full,ExtraTrees,mask withheld,P,E,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,P,E_fair,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,P,both,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,P,both_fair,120,0.0,False,False,120,0
+Mateo,full,ExtraTrees,mask withheld,O,free,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,O,N,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,O,N_fair,120,0.0,False,False,120,0
+Mateo,full,ExtraTrees,mask withheld,O,E,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,O,E_fair,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,O,both,120,1.0,True,True,0,0
+Mateo,full,ExtraTrees,mask withheld,O,both_fair,120,0.0,False,False,120,0
+Mateo,full,Ridge_10,mask withheld,P,free,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,P,N,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,P,N_fair,120,0.0,False,False,120,0
+Mateo,full,Ridge_10,mask withheld,P,E,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,P,E_fair,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,P,both,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,P,both_fair,120,0.0,False,False,120,0
+Mateo,full,Ridge_10,mask withheld,O,free,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,O,N,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,O,N_fair,120,0.0,False,False,120,0
+Mateo,full,Ridge_10,mask withheld,O,E,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,O,E_fair,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,O,both,120,1.0,True,True,0,0
+Mateo,full,Ridge_10,mask withheld,O,both_fair,120,0.0,False,False,120,0
+Mateo,center80,ExtraTrees,mask withheld,P,free,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,P,N,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,P,N_fair,120,0.0,False,False,120,0
+Mateo,center80,ExtraTrees,mask withheld,P,E,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,P,E_fair,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,P,both,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,P,both_fair,120,0.0,False,False,120,0
+Mateo,center80,ExtraTrees,mask withheld,O,free,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,O,N,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,O,N_fair,120,0.0,False,False,120,0
+Mateo,center80,ExtraTrees,mask withheld,O,E,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,O,E_fair,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,O,both,120,1.0,True,True,0,0
+Mateo,center80,ExtraTrees,mask withheld,O,both_fair,120,0.0,False,False,120,0
+Mateo,center80,Ridge_10,mask withheld,P,free,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,P,N,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,P,N_fair,120,0.0,False,False,120,0
+Mateo,center80,Ridge_10,mask withheld,P,E,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,P,E_fair,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,P,both,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,P,both_fair,120,0.0,False,False,120,0
+Mateo,center80,Ridge_10,mask withheld,O,free,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,O,N,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,O,N_fair,120,0.0,False,False,120,0
+Mateo,center80,Ridge_10,mask withheld,O,E,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,O,E_fair,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,O,both,120,1.0,True,True,0,0
+Mateo,center80,Ridge_10,mask withheld,O,both_fair,120,0.0,False,False,120,0
